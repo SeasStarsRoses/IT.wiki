@@ -1,15 +1,7 @@
-##### Table of Contents  
-[Author](#author)  
-[Installation](#installation)  
-[Links](##links)  
-[ADB and Fastboot](##adbfastboot)  
-[Test](#test)  
-...snip...    
-<a name="author"/>
-<a name="installation"/>
-<a name="links"/>
-<a name="adbfastboot"/>
-<a name="test"/>
+:toc: macro
+:toc-title:
+:toclevels: 99
+
 # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
