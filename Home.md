@@ -1,7 +1,13 @@
-:toc: macro
-:toc-title:
-:toclevels: 99
-
+##### Table of Contents  
+[Author](#author)  
+[Installation](#installation)  
+[Links](#links)  
+[Test](#test)  
+...snip...    
+<a name="author"/>
+<a name="installation"/>
+<a name="links"/>
+<a name="test"/>
 # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
