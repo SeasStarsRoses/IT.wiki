@@ -18,6 +18,7 @@ For the installation you need to install adb and fastboot. You can check if adb 
 Download [LineageOS Fairphone 2 Build](https://download.lineageos.org/FP2)
 ### TWRP
 Download [TWRP](https://dl.twrp.me/FP2/)
+## Load the battery to 100 %
 ## Reboot the phone
 Turn the Fairphone 2 off, hold the volume-down button and then press the power
 button until the Fairphone logo appears. The device is now in fastboot mode,
@@ -33,7 +34,22 @@ With the device powered off, hold [Volume Up + Power]. Release when boot logo ap
 # Install LineageOS from recovery
 ## Place the LineageOS .zip package on the root of the `/sdcard` directory
 Push lineage image to your device<br> 
-`adb push lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip /sdcard/`
+`adb push lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip /sdcard/`<br>
+This will copy the file to `/internal` Storage, you can copy it from there to the `/sdcard`
+## Reboot into recovery
+With the device powered off, hold [Volume Up + Power]. Release when boot logo appears.
+Choose `Swipe to allow modifications`
+## Make a backup
+Press `Backup button`<br>
+Select `Cache`, `System` and `Data partitions` to be wiped<br>
+Choose `Swipe to Backup`
+Choose `Back` to come back to main menu
+## Install
+Choose `Install`<br>
+Select the `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`
+## Do not root the device
+Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. You will loose the warranty, but not with Fairphone. I have chosen not to root the device.
+
 
 
 
