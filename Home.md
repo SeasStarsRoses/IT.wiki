@@ -1,13 +1,11 @@
 ##### Table of Contents  
 [Author](#author)  
 [Installation](#installation)  
-[Links](#links)  
-[Test](#test)  
+[ Links](#links)  
 ...snip...    
 <a name="author"/>
 <a name="installation"/>
 <a name="links"/>
-<a name="test"/>
 # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
@@ -61,7 +59,6 @@ Select the `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`
 Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. You will loose the warranty, but not with Fairphone. I have chosen not to root the device.
 ## Reboot
 Choose `Reboot System`
-# Test
 
 
 
