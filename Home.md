@@ -2,21 +2,24 @@
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 [Author](#author)  
+[Installation](#installation)  
+[Test](#test)  
 ...snip...    
 <a name="headers"/>
 <a name="emphasis"/>
 <a name="author"/>
+<a name="installation"/>
+<a name="test"/>
 # Headers
 content
 # Emphasis
 content
-
-
 # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
 ***
-# Installation Instructions for Android 7 on Fairphone 2 with Lineage using Linux
+# Installation
+Installation Instructions for Android 7 on Fairphone 2 with Lineage using Linux
 Lineage will help you to install Android as Open Source.<br>
 ## Links
 See the Lineage [Installation Instructions](https://wiki.lineageos.org/devices/FP2).
@@ -64,6 +67,7 @@ Select the `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`
 Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. You will loose the warranty, but not with Fairphone. I have chosen not to root the device.
 ## Reboot
 Choose `Reboot System`
+# Test
 
 
 
