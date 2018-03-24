@@ -1,24 +1,3 @@
-==German==
-
-===Etymology===
-From {{m|de|Inhalt}} + {{m|de|Verzeichnis}}
-
-===Noun===
-{{de-noun|n|Inhaltsverzeichnisses|Inhaltsverzeichnisse}}
-
-# [[table of contents]]
-
-====Declension====
-{{de-decl-noun-n|ses|se}}
-
-===Further reading===
-* {{R:Duden}}
-
-[[Category:de:Literature]]
-
-
-
-
 **Welcome to the Security wiki!**
 ***
 # Author
