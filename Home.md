@@ -32,7 +32,8 @@ plug it to your computer.
 ## Reboot into recovery to verify the installation
 With the device powered off, hold [Volume Up + Power]. Release when boot logo appears.
 # Install LineageOS from recovery
-## Place the LineageOS .zip package on the root of the `/sdcard` directory
+## Copy the Lineage file to your smartphone
+Place the LineageOS .zip package on the root of the `/sdcard` directory<br>
 Push lineage image to your device<br> 
 `adb push lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip /sdcard/`<br>
 This will copy the file to `/internal` Storage, you can copy it from there to the `/sdcard`
@@ -49,6 +50,8 @@ Choose `Install`<br>
 Select the `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`
 ## Do not root the device
 Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. You will loose the warranty, but not with Fairphone. I have chosen not to root the device.
+## Reboot
+Choose `Reboot System`
 
 
 
