@@ -2,9 +2,11 @@
 [1. Author](#author)  
 [2. Installation](#installation)  
 [2.1 Links](#links)  
+[2.2 ADB and Fastboot](#adb)  
 <a name="author"/>
 <a name="installation"/>
 <a name="links"/>
+<a name="adb"/>
 # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
