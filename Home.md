@@ -1,3 +1,24 @@
+==German==
+
+===Etymology===
+From {{m|de|Inhalt}} + {{m|de|Verzeichnis}}
+
+===Noun===
+{{de-noun|n|Inhaltsverzeichnisses|Inhaltsverzeichnisse}}
+
+# [[table of contents]]
+
+====Declension====
+{{de-decl-noun-n|ses|se}}
+
+===Further reading===
+* {{R:Duden}}
+
+[[Category:de:Literature]]
+
+
+
+
 **Welcome to the Security wiki!**
 ***
 # Author
@@ -14,9 +35,9 @@ For the installation you need to install adb and fastboot. You can check if adb 
 `fastboot`
 ## Downloads
 ### LineageOS Faiphone 2 Build
-[Download LineageOS Faiphone 2 Build](https://download.lineageos.org/FP2)
+Download [LineageOS Fairphone 2 Build](https://download.lineageos.org/FP2)
 ### TWRP
-[Download TWRP](https://dl.twrp.me/FP2/)
+Download [TWRP](https://dl.twrp.me/FP2/)
 ## Reboot the phone
 Turn the Fairphone 2 off, hold the volume-down button and then press the power
 button until the Fairphone logo appears. The device is now in fastboot mode,
