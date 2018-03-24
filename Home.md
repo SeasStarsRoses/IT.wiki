@@ -31,8 +31,8 @@ plug it to your computer.
 ## Reboot into recovery to verify the installation
 With the device powered off, hold [Volume Up + Power]. Release when boot logo appears.
 # Install LineageOS from recovery
-## Place the LineageOS .zip package on the root of the `/sdcard` directory: 
-### Push lineage image to your device 
+## Place the LineageOS .zip package on the root of the `/sdcard` directory
+Push lineage image to your device<br> 
 `adb push lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip /sdcard/`
 
 
