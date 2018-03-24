@@ -1,8 +1,7 @@
 ##### Table of Contents  
-[Author](#author)  
-[Installation](#installation)  
-[ Links](#links)  
-...snip...    
+[1. Author](#author)  
+[2. Installation](#installation)  
+[2.1 Links](#links)  
 <a name="author"/>
 <a name="installation"/>
 <a name="links"/>
