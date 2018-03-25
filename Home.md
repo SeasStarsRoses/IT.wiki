@@ -18,9 +18,10 @@
   - [Copy the Lineage file to your smartphone](#copy-the-lineage-file-to-your-smartphone)
   - [Reboot into recovery](#reboot-into-recovery)
   - [Make a backup](#make-a-backup)
+  - [Wipe](#wipe)
   - [Install](#install)
-  - [Do not root the device](#do-not-root-the-device)
-  - [Reboot](#reboot)
+    - [Do not root the device](#do-not-root-the-device)
+    - [Reboot](#reboot)
 # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
@@ -69,13 +70,17 @@ Press `Backup button`<br>
 Select `Cache`, `System` and `Data partitions` to be wiped<br>
 Choose `Swipe to Backup`
 Choose `Back` to come back to main menu
+## Wipe
+Wipes Data, Cach, and Dalvik<br>
+(not including internal storage)<br>
+Choose `swipe to factory reset`
 ## Install
 Choose `Install`<br>
 Select the `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`<br>
 Switch off `Zip signature verification`<br>
-## Do not root the device
+### Do not root the device
 Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. You will loose the warranty, but not with Fairphone. I have chosen not to root the device.
-## Reboot
+### Reboot
 Choose `Reboot System`
 
 
