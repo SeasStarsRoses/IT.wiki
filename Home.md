@@ -10,8 +10,9 @@
     - [LineageOS Faiphone 2 Build](#lineageos-faiphone-2-build)
     - [TWRP](#twrp)
   - [Load the battery to 100 %](#load-the-battery-to-100)
-  - [Reboot the phone](#reboot-the-phone)
-  - [Reboot the bootloader](#reboot-the-bootloader)
+  - [Reboot](#reboot)
+    - [Phone](#phone)
+    - [Bootloader](#bootloader)
   - [Make sure fastboot can see your device](#make-sure-fastboot-can-see-your-device)
   - [Flash recovery onto your device](#flash-recovery-onto-your-device)
   - [Reboot into recovery to verify the installation](#reboot-into-recovery-to-verify-the-installation)
@@ -20,7 +21,7 @@
   - [Make a backup](#make-a-backup)
   - [Wipe](#wipe)
   - [Install](#install)
-    - [Do not root the device](#do-not-root-the-device)
+    - [Root the device](#root-the-device)
     - [Reboot](#reboot)
 # Author
 Author: Peter Heide<br>
@@ -45,11 +46,12 @@ Verify signature: `sha256sum lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`
 ### TWRP
 Download [TWRP](https://dl.twrp.me/FP2/)
 ## Load the battery to 100 %
-## Reboot the phone
+## Reboot
+### Phone
 Turn the Fairphone 2 off, hold the volume-down button and then press the power
 button until the Fairphone logo appears. The device is now in fastboot mode,
 plug it to your computer.
-## Reboot the bootloader
+### Bootloader
 `adb reboot bootloader`
 ## Make sure fastboot can see your device
 `fastboot devices`
@@ -78,8 +80,8 @@ Choose `swipe to factory reset`
 Choose `Install`<br>
 Select the `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`<br>
 Switch off `Zip signature verification`<br>
-### Do not root the device
-Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. You will loose the warranty, but not with Fairphone. I have chosen not to root the device.
+### Root the device
+Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. This is necessary, otherwise the Firewall AFWall+ from F-Droid will not work.
 ### Reboot
 Choose `Reboot System`
 
