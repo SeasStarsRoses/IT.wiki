@@ -7,7 +7,7 @@
   - [Links](#links)
   - [ADB and Fastboot](#adb-and-fastboot)
   - [Downloads](#downloads)
-    - [LineageOS Faiphone 2 Build](#lineageos-faiphone-2-build)
+    - [LineageOS Faiphone 2 Builds](#lineageos-faiphone-2-build)
     - [TWRP](#twrp)
   - [Load the battery to 100 %](#load-the-battery-to-100)
   - [Reboot](#reboot)
@@ -23,6 +23,7 @@
   - [Install](#install)
     - [Root the device](#root-the-device)
     - [Reboot](#reboot)
+4. [Updates](#updates)
 # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
@@ -84,7 +85,16 @@ Switch off `Zip signature verification`<br>
 Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. This is necessary, otherwise the Firewall AFWall+ from F-Droid will not work.
 ### Reboot
 Choose `Reboot System`
-
+# Updates
+Check for updates on a regularly basis using `Settings -> About Phone -> LineageOS updates`.<br>
+All the following actions can be done completely on your smartphone, there is no Laptop required.<br>
+You need a browser on your smartphone and you need to grant  rights to download files and store them to your smartphone. For example you can use Firefox Klar from the [f-droid](https://f-droid.org/)<br>
+When there is a new update available, download and install it:
+* Download it from [LineageOS Fairphone 2 Builds](https://download.lineageos.org/FP2) and store it to your device, e.g. into the `Download` folder of your `Internal Storage`.
+* Install it from `Settings -> About Phone -> LineageOS updates`.
+* The device should reboot now. The TWRP menu should be displayed. Click `Install`.
+* Install, for example from `Download/lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`.
+* Switch the signature verification option off.
 
 
 
