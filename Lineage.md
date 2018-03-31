@@ -5,7 +5,7 @@ TABLE OF CONTENTS<br>
   - [Links](#links)
   - [ADB and Fastboot](#adb-and-fastboot)
   - [Downloads](#downloads)
-    - [LineageOS Faiphone 2 Builds](#lineageos-faiphone-2-build)
+    - [LineageOS Fairphone 2 Builds](#lineageos-fairphone-2-build)
     - [TWRP](#twrp)
   - [Load the battery to 100 %](#load-the-battery-to-100)
   - [Reboot](#reboot)
@@ -41,7 +41,7 @@ For the installation you need to install adb and fastboot. You can check if adb 
 `adb --help`<br>
 `fastboot`
 ## Downloads
-### LineageOS Faiphone 2 Build
+### LineageOS Fairphone 2 Build
 Download [LineageOS Fairphone 2 Build](https://download.lineageos.org/FP2)<br>
 Verify signature: `sha256sum lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`
 ### TWRP
