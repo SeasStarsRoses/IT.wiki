@@ -2,7 +2,7 @@ TABLE OF CONTENTS<br>
 1. [F-droid](#f-droid)
  - [Fennec](#fennec)
  - [Firefox Klar](#firefox-Klar)
-2. [Unknown Sources](#unknown-souces)
+2. [Unknown Sources](#unknown-sources)
 ***
 1. # F-droid
 Install the app store from f-droid.org. Then install only apps from this store.
