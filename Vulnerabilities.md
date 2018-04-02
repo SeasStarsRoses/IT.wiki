@@ -1,7 +1,7 @@
-[1. Spectre](#spectre)<br>
+1. [Spectre](#spectre)<br>
 [2. Meltdown](#meltdown)
 ***
-# 1. Spectre
+1. # Spectre
 According to [https://spectreattack.com/](https://spectreattack.com/):<br>
 Which systems are affected by Spectre?<br>
 Almost every system is affected by Spectre: Desktops, Laptops, Cloud Servers, as well as Smartphones. More specifically, all modern processors capable of keeping many instructions in flight are potentially vulnerable. In particular, we have verified Spectre on Intel, AMD, and ARM processors.<br>
