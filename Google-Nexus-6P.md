@@ -55,6 +55,15 @@ Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/ang
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
 ## 6.2 Installation
+Make sure your phone is chaged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
 ## 6.3 TWRP
-Setup instuctions can be found at[twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
+* Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
+* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with Chrome to your device.<br>
+* Note that `xx` is the version number.<br>
+* Install the `apk` file
+* Run the app with the following option: `Run with root permissions`.
+* Select `Flash`.
+* Select `Huawei Nexus 6P -- angler`.
+* Select and download the newest `twrp-x.y.z-0-angler.img`. `x`, `y` and `z` are the version numbers.
+* Power down and boot your device in [fastboot mode9](https://www.androidexplained.com/nexus-6p-fastboot-mode/).
