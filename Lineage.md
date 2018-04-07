@@ -94,7 +94,7 @@ When there is a new update available, download and install it:
 * Download it from [LineageOS Fairphone 2 Builds](https://download.lineageos.org/FP2) and store it to your device, e.g. into the `Download` folder of your `Internal Storage`.
 * Install it from `Settings -> About Phone -> LineageOS updates`.
 * The device should reboot now. The TWRP menu should be displayed. Click `Install`.
-* Install, for example from `Download/lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`.
+* Install, for example from `/data/lineageos_updates` or `/sdcard/Download/lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`.
 * Switch the signature verification option off.
 
 
