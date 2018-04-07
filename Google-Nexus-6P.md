@@ -14,6 +14,7 @@
 - [6. Lineage](#5-lineage)
   - [6.1 Download](#61-download)
   - [6.2 Installation](#62-installation)
+  - [6.3 TWRP](#63-twrp)
 ***
 # 1 Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -22,7 +23,7 @@ Installing Lineage on your smartphone might lead to a data loss or hardware dama
 Here you can find informations about the smartphone Google Nexus 6P from the manufacturer Huawei.
 ***
 # 3. Infos
-## 3.1 Technical Specifications
+## 3.1 Technical Specification
 The [technical specifications](https://support.google.com/nexus/answer/6102470?hl=en&ref_topic=3415518) are from Google Support.
 ## 3.1 Wiki
 The device is described in [Wikipedia](https://en.wikipedia.org/wiki/Nexus_6P).
@@ -55,3 +56,5 @@ Verify the signature with the following Linux command and compare it with the `s
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
 ## 6.2 Installation
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
+## 6.3 TWRP
+Setup instuctions can be found at[twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
