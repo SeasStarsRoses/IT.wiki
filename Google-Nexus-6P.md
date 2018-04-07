@@ -3,20 +3,24 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Disclaimer](#1-disclaimer)
 - [2. About](#2-about)
-- [3. Delivery](#3-delivery)
-- [4. Backup](#4-backup)
-  - [4.1 Developer Mode](#41-developer-mode)
-  - [4.2 USB Debugging](#42-usb-debugging)
-  - [4.3 adb](#42-adb)
-- [5. Lineage](#5-lineage)
-  - [5.1 Download](#51-download)
-  - [5.2 Installation](#52-installation)
+- [3. Wiki](#3-wiki)
+- [4. Delivery](#4-delivery)
+- [5. Backup](#5-backup)
+  - [5.1 Developer Mode](#51-developer-mode)
+  - [5.2 USB Debugging](#52-usb-debugging)
+  - [5.3 adb](#53-adb)
+- [6. Lineage](#5-lineage)
+  - [6.1 Download](#61-download)
+  - [6.2 Installation](#62-installation)
 ***
 # 1 Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
 ***
 # 2. About
 Here you can find informations about the smartphone Google Nexus 6P from the manufacturer Huawei.
+***
+# 3. Wiki
+The device is described in [Wikipedia](https://en.wikipedia.org/wiki/Nexus_6P).
 ***
 # 3. Delivery
 The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
@@ -38,10 +42,11 @@ Get a shell: `adb shell`.<br>
 # 5. Lineage 
 Lineage is Open Source and installs Android with security updates.<br>
 It comes without Google Apps, so it will run faster, you need less disk space and you battery will last longer. Another advantage ist that your data belong to you and not to anyone else.<br>
+The Lineage version 15.1 installs the Android version 8.1.
 ## 5.1 Download
 Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/angler) version, for example `lineage-15.1-yyyymmdd-nightly-angler-signed.zip`.<br>
 `yyyy` is the year, `mm` the month and `dd` the day.<br> 
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
 ## 5.2 Installation
-
+Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
