@@ -6,4 +6,4 @@ TABLE OF CONTENTS<br>
 Here you can find informations about the smartphone Google Nexus 6P from the manufacturer Huawei.
 ***
 2. # Delivery
-The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a Link with a Chinese Symbol at the start page. 
+The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
