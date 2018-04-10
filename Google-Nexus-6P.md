@@ -15,6 +15,8 @@
   - [6.1 Download](#61-download)
   - [6.2 Installation](#62-installation)
   - [6.3 TWRP](#63-twrp)
+    - [6.3.1 Smartphone](#631-smartphone)
+    - [6.3.1 Laptop](#631-laptop)
 ***
 # 1 Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -55,9 +57,10 @@ Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/ang
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
 ## 6.2 Installation
-Make sure your phone is chaged before you continue and charge it during the installation process.
+Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
 ## 6.3 TWRP
+### 6.3.1 Smartphone
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with Chrome to your device.<br>
 * Note that `xx` is the version number.<br>
@@ -66,4 +69,11 @@ Please follow the installation [instructions](https://wiki.lineageos.org/devices
 * Select `Flash`.
 * Select `Huawei Nexus 6P -- angler`.
 * Select and download the newest `twrp-x.y.z-0-angler.img`. `x`, `y` and `z` are the version numbers.
-* Power down and boot your device in [fastboot mode9](https://www.androidexplained.com/nexus-6p-fastboot-mode/).
+* Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/) or [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/).
+### 6.3.2 Linux Laptop
+* [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
+* Rename the downloaded twrp file: `cp twrp-3.2.1-0-angler.img twrp.img`
+* Reboot device in fastboot mode: `adb reboot bootloader`
+* Install: `fastboot flash recovery twrp.img`
+* Reboot device: `fastboot reboot`
+
