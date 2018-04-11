@@ -12,11 +12,12 @@
   - [5.2 USB Debugging](#52-usb-debugging)
   - [5.3 adb](#53-adb)
 - [6. Lineage](#5-lineage)
-  - [6.1 Download](#61-download)
-  - [6.2 Installation](#62-installation)
-  - [6.3 TWRP](#63-twrp)
-    - [6.3.1 Smartphone](#631-smartphone)
-    - [6.3.1 Laptop](#631-laptop)
+  - [6.1 Smartphone](#61-smartphone)
+  - [6.2 Download](#62-download)
+  - [6.3 Installation](#63-installation)
+  - [6.4 TWRP](#64-twrp)
+    - [6.4.1 Smartphone](#641-smartphone)
+    - [6.4.2 Laptop](#642laptop)
 ***
 # 1 Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -51,16 +52,22 @@ Get a shell: `adb shell`.<br>
 Lineage is Open Source and installs Android with security updates.<br>
 It comes without Google Apps, so it will run faster, you need less disk space and you battery will last longer. Another advantage ist that your data belong to you and not to anyone else.<br>
 The Lineage version 15.1 installs the Android version 8.1.
-## 6.1 Download
+## 6.1 Smartphone
+Enable adb in Android’s developer options:
+* Click seven times at `Settings -> About phone -> Build number`.
+* A message shows up like: `You are now a developer` or `Developer mode has been enabled`.
+* Choose `Settings ->  System -> Developer Options -> USB debugging -> on`
+* To be able to flash the device choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
+## 6.2 Download
 Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/angler) version, for example `lineage-15.1-yyyymmdd-nightly-angler-signed.zip`.<br>
 `yyyy` is the year, `mm` the month and `dd` the day.<br> 
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
-## 6.2 Installation
+## 6.3 Installation
 Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
-## 6.3 TWRP
-### 6.3.1 Smartphone
+## 6.4 TWRP
+### 6.4.1 Smartphone
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with Chrome to your device.<br>
 * Note that `xx` is the version number.<br>
@@ -70,10 +77,9 @@ Please follow the installation [instructions](https://wiki.lineageos.org/devices
 * Select `Huawei Nexus 6P -- angler`.
 * Select and download the newest `twrp-x.y.z-0-angler.img`. `x`, `y` and `z` are the version numbers.
 * Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/) or [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/).
-### 6.3.2 Linux Laptop
+### 6.4.2 Linux Laptop
 * [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
 * Rename the downloaded twrp file: `cp twrp-3.2.1-0-angler.img twrp.img`
 * Reboot device in fastboot mode: `adb reboot bootloader`
 * Install: `fastboot flash recovery twrp.img`
 * Reboot device: `fastboot reboot`
-
