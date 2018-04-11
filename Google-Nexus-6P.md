@@ -18,6 +18,8 @@
   - [6.4 TWRP](#64-twrp)
     - [6.4.1 Smartphone](#641-smartphone)
     - [6.4.2 Laptop](#642laptop)
+    - [6.4.3 Smartphone Fastboot device](#643smartphone-fastboot-device)
+    - [6.4.4 Laptop](#644laptop)
 ***
 # 1 Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -67,7 +69,7 @@ Verify the signature with the following Linux command and compare it with the `s
 Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
 ## 6.4 TWRP
-### 6.4.1 Smartphone
+### 6.4.1 Smartphone (draft)
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with Chrome to your device.<br>
 * Note that `xx` is the version number.<br>
@@ -80,6 +82,18 @@ Please follow the installation [instructions](https://wiki.lineageos.org/devices
 ### 6.4.2 Linux Laptop
 * [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
 * Rename the downloaded twrp file: `cp twrp-3.2.1-0-angler.img twrp.img`
-* Reboot device in fastboot mode: `adb reboot bootloader`
-* Install: `fastboot flash recovery twrp.img`
-* Reboot device: `fastboot reboot`
+### 6.4.3 Smartphone Fastboot device
+* Switch smartphone off
+* Switch smartphone on again an press `Power and VolumeDown` buttons at the same time
+* Press `Volume down` to see the `Reboot bootloader` menu.
+* Press `Power` to select the `Reboot bootloader` menu.
+### 6.4.4 Linux Laptop
+* Laptop
+** Check for devices: `sudo adb fastboot devices`
+** Ask for flash permisstions: `sudo fastboot flashing unlock`
+* On Smartphone answer the question `Unlock bootloader` with `Yes` and press `Power`.
+* Laptop Install: `sudo fastboot flash recovery twrp.img`
+* Smartphone
+** Launch Smartphone
+** When getting asked for Mount Passwort try `Cancel`.
+
