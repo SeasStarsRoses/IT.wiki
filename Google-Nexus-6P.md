@@ -21,7 +21,7 @@
     - [6.4.3 Smartphone Fastboot device](#643smartphone-fastboot-device)
     - [6.4.4 Laptop](#644laptop)
 ***
-# 1 Disclaimer
+# 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
 ***
 # 2. About
