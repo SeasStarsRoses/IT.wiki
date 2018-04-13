@@ -11,7 +11,7 @@
   - [5.1 Developer Mode](#51-developer-mode)
   - [5.2 USB Debugging](#52-usb-debugging)
   - [5.3 adb](#53-adb)
-- [6. Lineage](#5-lineage)
+- [6. Lineage](#6-lineage)
   - [6.1 Enable adb](#61-enable-adb)
   - [6.2 Download](#62-download)
   - [6.3 Installation](#63-installation)
@@ -37,7 +37,6 @@ The device is described in [Wikipedia](https://en.wikipedia.org/wiki/Nexus_6P).
 The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
 ***
 # 5. Backup
-This chapter is currently in draft status.
 ## 5.1 Developer Mode
 Enable Developer Mode on Smartphone:<br>
 * Click seven times at `Settings -> About phone -> Build number`
@@ -58,6 +57,11 @@ Non-copyright restrictions: https://commons.wikimedia.org/wiki/Commons:Non-copyr
 Lineage is Open Source and installs Android with security updates.<br>
 It comes without Google Apps, so it will run faster, you need less disk space and you battery will last longer. Another advantage ist that your data belong to you and not to anyone else.<br>
 The Lineage version 15.1 installs the Android version 8.1.
+***
+<a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" height="200" width="200"></a><br>
+Source: [Wikipedia](https://en.wikipedia.org/wiki/File:Android_robot.svg)<br>
+License: https://commons.wikimedia.org/wiki/Commons:Licensing<br>
+***
 ## 6.1 Enable adb
 Enable adb in Android’s developer options of the smartphone:
 * Click seven times at `Settings -> About phone -> Build number`.
