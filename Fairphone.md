@@ -24,10 +24,15 @@ Install the IceCatMobile browser from f-droid.
 Make sure that the option `Settings -> Security -> Unknown Sources` is switched off. Only switch it on temporarily during the time you need it, e.g. for installing f-droid.
 ***
 # 4. Lineage
+<a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
+Source: [Wikimedia](https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg)<br>
+Non-copyright restrictions: https://commons.wikimedia.org/wiki/Commons:Non-copyright_restrictions<br>
+***
 Check for updates on a regularly basis using `Settings -> About Phone -> LineageOS updates`.<br>
 When there is a new update available, download and install it:
 * Not every browser on you smartphone can download files. You can try for example `Firefox Klar` or `IceCatMobile`<br>
-* Download `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip` from [LineageOS Downloads](https://download.lineageos.org/FP2) and store it on your device, e.g. into the `Download` folder of your `Internal Storage`.
+* Download `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip` from [LineageOS Downloads]
+(https://download.lineageos.org/FP2) and store it on your device, e.g. into the `Download` folder of your `Internal Storage`.
 * Reboot in Recovery Mode:
 ** Switch the Fairphone Off
 ** Switch it on again by holding the `Power` and `Volume Down` buttons at the same time.
