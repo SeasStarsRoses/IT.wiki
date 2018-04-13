@@ -12,14 +12,14 @@
   - [5.2 USB Debugging](#52-usb-debugging)
   - [5.3 adb](#53-adb)
 - [6. Lineage](#5-lineage)
-  - [6.1 Smartphone](#61-smartphone)
+  - [6.1 Enable adb](#61-enable-adb)
   - [6.2 Download](#62-download)
   - [6.3 Installation](#63-installation)
   - [6.4 TWRP](#64-twrp)
-    - [6.4.1 Smartphone](#641-smartphone)
-    - [6.4.2 Laptop](#642laptop)
-    - [6.4.3 Smartphone Fastboot device](#643smartphone-fastboot-device)
-    - [6.4.4 Laptop](#644laptop)
+    - [6.4.1 Download TWRP](#641-download-twrp)
+    - [6.4.2 Fastboot device](#642-fastboot-device)
+    - [6.4.3 Flash Device](#643-flash-device)
+    - [6.4.4 Installing LineageOS](#643-installing-LineageOS)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -50,12 +50,16 @@ On you Linux Laptop run the following commands.<br>
 List your smartphone: `adb devices`.<br>
 Get a shell: `adb shell`.<br> 
 ***
-# 6. Lineage 
+# 6. Lineage
+<a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
+Source: [Wikimedia](https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg)<br>
+Non-copyright restrictions: https://commons.wikimedia.org/wiki/Commons:Non-copyright_restrictions<br>
+***
 Lineage is Open Source and installs Android with security updates.<br>
 It comes without Google Apps, so it will run faster, you need less disk space and you battery will last longer. Another advantage ist that your data belong to you and not to anyone else.<br>
 The Lineage version 15.1 installs the Android version 8.1.
-## 6.1 Smartphone
-Enable adb in Android’s developer options:
+## 6.1 Enable adb
+Enable adb in Android’s developer options of the smartphone:
 * Click seven times at `Settings -> About phone -> Build number`.
 * A message shows up like: `You are now a developer` or `Developer mode has been enabled`.
 * Choose `Settings ->  System -> Developer Options -> USB debugging -> on`
@@ -69,7 +73,7 @@ Verify the signature with the following Linux command and compare it with the `s
 Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
 ## 6.4 TWRP
-### 6.4.1 Smartphone (draft)
+### 6.4.1 Download TWRP
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with Chrome to your device.<br>
 * Note that `xx` is the version number.<br>
@@ -78,22 +82,25 @@ Please follow the installation [instructions](https://wiki.lineageos.org/devices
 * Select `Flash`.
 * Select `Huawei Nexus 6P -- angler`.
 * Select and download the newest `twrp-x.y.z-0-angler.img`. `x`, `y` and `z` are the version numbers.
-* Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/) or [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/).
-### 6.4.2 Linux Laptop
+* Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/) or [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/).<br>
+On your Linux Laptop:<br>
 * [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
 * Rename the downloaded twrp file: `cp twrp-3.2.1-0-angler.img twrp.img`
-### 6.4.3 Smartphone Fastboot device
+### 6.4.2 Fastboot device
+On your smartphone:<br>
 * Switch smartphone off
 * Switch smartphone on again an press `Power and VolumeDown` buttons at the same time
 * Press `Volume down` to see the `Reboot bootloader` menu.
 * Press `Power` to select the `Reboot bootloader` menu.
-### 6.4.4 Linux Laptop
+### 6.4.3 Flash Device
 * Laptop
-** Check for devices: `sudo adb fastboot devices`
-** Ask for flash permisstions: `sudo fastboot flashing unlock`
+  * Check for devices: `sudo adb fastboot devices`
+  * Ask for flash permissions: `sudo fastboot flashing unlock`
 * On Smartphone answer the question `Unlock bootloader` with `Yes` and press `Power`.
 * Laptop Install: `sudo fastboot flash recovery twrp.img`
 * Smartphone
-** Launch Smartphone
-** When getting asked for Mount Passwort try `Cancel`.
+  * Launch Smartphone
+  * When getting asked for Mount Passwort try `Cancel` or `default_password`.
+### 6.4.4 Installing LineageOS
+Do not encrypt your device, because encryption is not working properly.<br>
 
