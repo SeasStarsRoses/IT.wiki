@@ -9,17 +9,15 @@
 - [4. Delivery](#4-delivery)
 - [5. Backup](#5-backup)
   - [5.1 Developer Mode](#51-developer-mode)
-  - [5.2 USB Debugging](#52-usb-debugging)
-  - [5.3 adb](#53-adb)
+  - [5.2 adb](#52-adb)
 - [6. Lineage](#6-lineage)
-  - [6.1 Enable adb](#61-enable-adb)
-  - [6.2 Download](#62-download)
-  - [6.3 Installation](#63-installation)
-  - [6.4 TWRP](#64-twrp)
-    - [6.4.1 Download TWRP](#641-download-twrp)
-    - [6.4.2 Fastboot device](#642-fastboot-device)
-    - [6.4.3 Flash Device](#643-flash-device)
-    - [6.4.4 Installing LineageOS](#643-installing-LineageOS)
+  - [6.1 Download](#61-download)
+  - [6.2 Installation](#62-installation)
+  - [6.3 TWRP](#63-twrp)
+    - [6.3.1 Download and install](#631-download-and-install)
+    - [6.3.2 Fastboot device](#632-fastboot-device)
+    - [6.3.3 Flash Device](#633-flash-device)
+    - [6.3.4 Installing LineageOS](#634-installing-LineageOS)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -41,13 +39,13 @@ The smartphone might be delivered with Chinese default language. Don't worry whe
 Enable Developer Mode on Smartphone:<br>
 * Click seven times at `Settings -> About phone -> Build number`
 * A message shows up like: `You are now a developer` or `Developer mode has been enabled`
-## 5.2 USB Debugging
-Enable USB Debugging on Smartphone:<br>
-Choose `Settings ->  Developer Options -> USB debugging -> on`
-## 5.3 ADB
+* Enable USB Debugging on Smartphone: Choose `Settings ->  Developer Options -> USB debugging -> on`
+* To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
+## 5.2 ADB
 On you Linux Laptop run the following commands.<br>
-List your smartphone: `adb devices`.<br>
-Get a shell: `adb shell`.<br> 
+Launch adb server: `sudo adb start-server`.<br>
+List your smartphone: `sudo adb devices`.<br>
+Get a shell: `sudo adb shell`.<br> 
 ***
 # 6. Lineage
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
@@ -55,56 +53,72 @@ Source: [Wikimedia](https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageO
 Non-copyright restrictions: https://commons.wikimedia.org/wiki/Commons:Non-copyright_restrictions<br>
 ***
 Lineage is Open Source and installs Android with security updates.<br>
-It comes without Google Apps, so it will run faster, you need less disk space and you battery will last longer. Another advantage ist that your data belong to you and not to anyone else.<br>
+It comes without Google Apps, it will run faster, you need less disk space and you battery will last longer. Another advantage ist that your data belong to you and not to anyone else.<br>
 The Lineage version 15.1 installs the Android version 8.1.
 ***
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" height="200" width="200"></a><br>
 Source: [Wikipedia](https://en.wikipedia.org/wiki/File:Android_robot.svg)<br>
 License: https://commons.wikimedia.org/wiki/Commons:Licensing<br>
 ***
-## 6.1 Enable adb
-Enable adb in Android’s developer options of the smartphone:
-* Click seven times at `Settings -> About phone -> Build number`.
-* A message shows up like: `You are now a developer` or `Developer mode has been enabled`.
-* Choose `Settings ->  System -> Developer Options -> USB debugging -> on`
-* To be able to flash the device choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
-## 6.2 Download
+## 6.1 Download
 Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/angler) version, for example `lineage-15.1-yyyymmdd-nightly-angler-signed.zip`.<br>
 `yyyy` is the year, `mm` the month and `dd` the day.<br> 
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
-## 6.3 Installation
+## 6.2 Installation
 Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
-## 6.4 TWRP
-### 6.4.1 Download TWRP
+## 6.3 TWRP
+### 6.3.1 Download and install
+Download and install:<br>
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
-* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with Chrome to your device.<br>
+* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefix Klar` or `IceCatMobile` to your device.<br>
 * Note that `xx` is the version number.<br>
 * Install the `apk` file
 * Run the app with the following option: `Run with root permissions`.
-* Select `Flash`.
+* Select `TWRP Flash`.
 * Select `Huawei Nexus 6P -- angler`.
 * Select and download the newest `twrp-x.y.z-0-angler.img`. `x`, `y` and `z` are the version numbers.
-* Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/) or [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/).<br>
+* Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/) or [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/).<br><br>
 On your Linux Laptop:<br>
 * [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
 * Rename the downloaded twrp file: `cp twrp-3.2.1-0-angler.img twrp.img`
-### 6.4.2 Fastboot device
+### 6.3.2 Fastboot device
 On your smartphone:<br>
 * Switch smartphone off
 * Switch smartphone on again an press `Power and VolumeDown` buttons at the same time
 * Press `Volume down` to see the `Reboot bootloader` menu.
 * Press `Power` to select the `Reboot bootloader` menu.
-### 6.4.3 Flash Device
+### 6.3.3 Flash Device
 * Laptop
-  * Check for devices: `sudo adb fastboot devices`
+  * Check for devices: `sudo fastboot devices`
   * Ask for flash permissions: `sudo fastboot flashing unlock`
-* On Smartphone answer the question `Unlock bootloader` with `Yes` and press `Power`.
+* On Smartphone when asked answer the question `Unlock bootloader` with `Yes` and press `Power`.
 * Laptop Install: `sudo fastboot flash recovery twrp.img`
 * Smartphone
-  * Launch Smartphone
-  * When getting asked for Mount Passwort try `Cancel` or `default_password`.
-### 6.4.4 Installing LineageOS
-Do not encrypt your device, because encryption is not working properly.<br>
+  * Launch Smartphone in Recovery mode.
+  * When getting asked for Mount Passwort try `default_password` or `Cancel`.
+### 6.3.4 Installing LineageOS
+* Do not encrypt your device, because encryption is not working properly.
+* Select the `Backup` button to create a backup.
+  * Select `Cache`, `System` and `Data` partitions to be wiped. It would be nice to back up everything, but you probaby do not have the disk space.
+  * Choose Swipe to Backup Choose Back to come back to main menu
+  * Press `Back` arrow to get back to the `Team Win Recovery Project` main menu. Do not restart.
+* Wipe
+  * Choose `Wipe` and then `Advanced Wipe`.
+  * Select `Cache`, `System` and `Data` partitions to be wiped and then `Swipe` to Wipe.
+  * Press `Back` button and then `Back` arrow to get back to the `Team Win Recovery Project` main menu. Do not restart.
+* Install
+  * Choose `Install`
+  * Navigate to `/sdcard/Download' folder
+  * Select the `lineage-15.1-yyyymmdd-nightly-angler-signed.zip` package where `yyyymmdd` is the date format.
+  * Switch off `Zip signature verification`
+  * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the arm64 package or using any other method you prefer.
+* Root the device
+  * Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. The answer is Yes!
+  * It will give you full admin right on the Operation System. This is necessary, otherwise the Firewall AFWall+ from F-Droid will not work.
+* Reboot: Choose `Reboot System`
+
+
+
 
