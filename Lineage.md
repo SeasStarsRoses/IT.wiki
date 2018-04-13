@@ -21,14 +21,13 @@ TABLE OF CONTENTS<br>
   - [Install](#install)
     - [Root the device](#root-the-device)
     - [Reboot](#reboot)
-4. [Updates](#4.-updates)
 ***
 1. # Author
 Author: Peter Heide<br>
 E-Mail: pheide@t-online.de<br>
 ***
 2. # Disclaimer
-Installing Lineage on your smarphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.
+Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.
 ***
 3. # Installation
 Installation Instructions for Android 7 on Fairphone 2 with Lineage using Linux
@@ -85,24 +84,3 @@ Switch off `Zip signature verification`<br>
 Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. It will give you full admin right on the Operation System. This is necessary, otherwise the Firewall AFWall+ from F-Droid will not work.
 ### Reboot
 Choose `Reboot System`
-***
-# 4. Updates
-Check for updates on a regularly basis using `Settings -> About Phone -> LineageOS updates`.<br>
-All the following actions can be done completely on your smartphone, there is no Laptop required.<br>
-You need a browser on your smartphone and you need to grant  rights to download files and store them to your smartphone. For example you can use Firefox Klar from the [f-droid](https://f-droid.org/)<br>
-When there is a new update available, download and install it:
-* Download it from [LineageOS Fairphone 2 Builds](https://download.lineageos.org/FP2) and store it to your device, e.g. into the `Download` folder of your `Internal Storage`.
-* Install it from `Settings -> About Phone -> LineageOS updates`.
-* The device should reboot now. The TWRP menu should be displayed. Click `Install`.
-* Install, for example from `/data/lineageos_updates` or `/sdcard/Download/lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`.
-* Switch the signature verification option off.
-
-
-
-
-
-
-
-
-
-
