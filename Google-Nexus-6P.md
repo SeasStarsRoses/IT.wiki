@@ -22,6 +22,9 @@
     - [6.3.5 Flash Device](#635-flash-device)
     - [6.3.6 Installing LineageOS](#636-installing-LineageOS)
     - [6.3.7 Please lock the bootloader message](#637-please-lock-the-bootloader-message)
+- [7. F-droid](#7-f-droid)
+    - [7.1 Firefox Klar](#71-firefox-klar)
+    - [7.2 QR Scanner](#72-qr-scanner)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -51,9 +54,10 @@ Enable Developer Mode on Smartphone:<br>
 * To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
 ## 5.2 ADB
 On you Linux Laptop run the following commands.<br>
-Launch adb server: `sudo adb start-server`.<br>
-List your smartphone: `sudo adb devices`.<br>
-Get a shell: `sudo adb shell`.<br> 
+* Launch adb server: `sudo adb start-server`.
+* List your smartphone: `sudo adb devices`.
+* Get a shell: `sudo adb shell`. You need to confirm on your device.
+* Get root: `sudo adb root`. You need to confirm on your device.
 ***
 # 6. Lineage
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
@@ -134,9 +138,11 @@ On your smartphone:<br>
   `Your device software can't be checked for corruption. Please lock the bootloader.`<br>
   `Visit the link on another device:`<br>
   [g.co/ABH](https://support.google.com/android/answer/6185381?visit_id=0-636592454939125254-1747999050&p=verified_boot&rd=1)
-
-  
-  
-
-
-
+***
+# 7. F-droid
+* Install the free online app store [F-droid](f-droid.org).
+* In `Settings` enable the option `Grey out anti-feature apps`.
+## 7.1 Firefox Klar
+The Mozilla Firefox Klar browser protects your privacy.
+## 7.2 QR Scanner
+The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeScanner/) is under a free [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
