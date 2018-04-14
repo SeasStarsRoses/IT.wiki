@@ -3,7 +3,7 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Tesseract.ocr](#1-tesseract-ocr)
 - [2. Lios](#2-lios)
-- [3. gImageReader](#3-3. gImageReader)
+- [3. gImageReader](#3-gImageReader)
 ***
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>
 Copyright: https://commons.wikimedia.org/wiki/File:TesseractLogo.png
@@ -18,6 +18,6 @@ Copyright: https://commons.wikimedia.org/wiki/File:TesseractLogo.png
 * `LIOS` is using `Tesseract-ocr` as OCR engine.
 ***
 # 3. gImageReader
-* [gImageReader](https://github.com/manisandro/gImageReader) is a simple frontent for tesseract-orr.
+* [gImageReader](https://github.com/manisandro/gImageReader) is a simple frontent for `tesseract-ocr`.
 * It is a free software under the [GNU General Public License v3.0](https://github.com/manisandro/gImageReader/blob/master/COPYING).
 * It is available in the officially [Debian repositories](https://packages.debian.org/unstable/main/gimagereader).
