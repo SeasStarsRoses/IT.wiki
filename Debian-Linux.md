@@ -3,10 +3,12 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Tesseract.ocr](#1-tesseract-ocr)
 - [2. Lios](#2-lios)
+- [3. gImageReader](#3-3. gImageReader)
 ***
+<a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>
+Copyright: https://commons.wikimedia.org/wiki/File:TesseractLogo.png
 # 1. Tesseract-ocr
-[Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0.<br>
-For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).
+[Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).
 ***
 # 2. Lios
 * [Lios](https://sourceforge.net/projects/lios/) is a free and open source software for converting print into text using a scanner or camera. It can also produce text from other sources. Such as images, Pdf, or screenshot. Lios is released under GPL3 licence.<br>
@@ -14,3 +16,8 @@ For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(s
 * Lios cannot read German Umlaute, so the German language has to be installed first to get better results.
 * Rectangles can be defined where the software is searching for text.
 * `LIOS` is using `Tesseract-ocr` as OCR engine.
+***
+# 3. gImageReader
+* [gImageReader](https://github.com/manisandro/gImageReader) is a simple frontent for tesseract-orr.
+* It is a free software under the [GNU General Public License v3.0](https://github.com/manisandro/gImageReader/blob/master/COPYING).
+* It is available in the officially [Debian repositories](https://packages.debian.org/unstable/main/gimagereader).
