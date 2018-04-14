@@ -12,19 +12,24 @@
   - [5.1 Developer Mode](#51-developer-mode)
   - [5.2 adb](#52-adb)
 - [6. Lineage](#6-lineage)
-  - [6.1 Download](#61-download)
+  - [6.1 Downloads](#61-downloads)
+    - [6.1.1 Lineage](6.1.1-lineage)
+    - [6.1.2 Root Access](6.1.2-root-access)
+    - [6.1.3 TWRP](6.1.3-twrp)
   - [6.2 Installation](#62-installation)
   - [6.3 TWRP](#63-twrp)
-    - [6.3.1 Download](#631-download)
+    - [6.3.1 Install](#631-install)
     - [6.3.2 Boot in fastboot mode](#632-boot-in-fastboot-mode)
     - [6.3.3 Boot in recovery mode](#633-boot-in-recovery-mode)
     - [6.3.4 Fastboot device](#634-fastboot-device)
     - [6.3.5 Flash Device](#635-flash-device)
-    - [6.3.6 Installing LineageOS](#636-installing-LineageOS)
+    - [6.3.6 Installing LineageOS](#636-installing-lineageos)
     - [6.3.7 Please lock the bootloader message](#637-please-lock-the-bootloader-message)
-- [7. F-droid](#7-f-droid)
-    - [7.1 Firefox Klar](#71-firefox-klar)
-    - [7.2 QR Scanner](#72-qr-scanner)
+- [7. F-Droid](#7-f-droid)
+    - [7.1 File Manager](#71-file-manager)
+    - [7.2 Firefox Klar](#72-firefox-klar)
+    - [7.3 QR Scanner](#73-qr-scanner)
+    - [7.4 Termux](#74-termux)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -58,6 +63,7 @@ On you Linux Laptop run the following commands.<br>
 * List your smartphone: `sudo adb devices`.
 * Get a shell: `sudo adb shell`. You need to confirm on your device.
 * Get root: `sudo adb root`. You need to confirm on your device.
+* Remount for write rights: `sudo adb remount`.
 ***
 # 6. Lineage
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
@@ -72,16 +78,24 @@ The Lineage version 15.1 installs the Android version 8.1.
 Source: [Wikipedia](https://en.wikipedia.org/wiki/File:Android_robot.svg)<br>
 License: https://commons.wikimedia.org/wiki/Commons:Licensing<br>
 ***
-## 6.1 Download
+## 6.1 Downloads
+### 6.1.1 Lineage
 Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/angler) version, for example `lineage-15.1-yyyymmdd-nightly-angler-signed.zip`.<br>
 `yyyy` is the year, `mm` the month and `dd` the day.<br> 
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
+### 6.1.2 Root Access
+Download [addonsu-14.1-arm64-signed.zip](https://download.lineageos.org/extras).
+### 6.1.3 TWRP
+Download:<br>
+* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefix Klar` or `IceCatMobile` to your device.<br>
+* Note that `xx` is the version number.<br>
 ## 6.2 Installation
 Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
 ## 6.3 TWRP
-### 6.3.1 Download
+### 6.3.1 Install
+Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).<br>
 Download and install:<br>
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefix Klar` or `IceCatMobile` to your device.<br>
@@ -92,10 +106,10 @@ Download and install:<br>
 * Select `Huawei Nexus 6P -- angler`.
 * Select and download the newest `twrp-x.y.z-0-angler.img`. `x`, `y` and `z` are the version numbers.
 ### 6.3.2 Boot in fastboot mode
-* Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/).<br><br>
-On your Linux Laptop:<br>
-* [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
-* Rename the downloaded twrp file: `cp twrp-3.2.1-0-angler.img twrp.img`
+* Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/).
+* On your Linux Laptop:<br>
+  * [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
+  * Rename the downloaded twrp file: `cp twrp-x.y.z-0-angler.img twrp.img`
 ### 6.3.3 Boot in recovery mode
 On your smartphone:<br>
 * Switch smartphone off
@@ -103,16 +117,17 @@ On your smartphone:<br>
 * Press `Volume down` to see the `Reboot bootloader` menu.
 * Press `Power` to select the `Reboot bootloader` menu.
 * This is also described in [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/)
-### 6.3.4 Flash Device
+### 6.3.4 Fastboot Device
 * Laptop
   * Check for devices: `sudo fastboot devices`
   * Ask for flash permissions: `sudo fastboot flashing unlock`
 * On Smartphone when asked answer the question `Unlock bootloader` with `Yes` and press `Power`.
+### 6.3.5 Flash Device
 * Laptop Install: `sudo fastboot flash recovery twrp.img`
 * Smartphone
   * Launch Smartphone in Recovery mode.
   * When getting asked for Mount Passwort try `default_password` or `Cancel`.
-### 6.3.5 Installing LineageOS
+### 6.3.6 Installing LineageOS
 * Do not encrypt your device, because encryption is not working properly.
 * Select the `Backup` button to create a backup.
   * Select `Cache`, `System` and `Data` partitions to be wiped. It would be nice to back up everything, but you probaby do not have the disk space.
@@ -127,22 +142,26 @@ On your smartphone:<br>
   * Navigate to `/sdcard/Download' folder
   * Select the `lineage-15.1-yyyymmdd-nightly-angler-signed.zip` package where `yyyymmdd` is the date format.
   * Switch off `Zip signature verification`
-  * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the arm64 package or using any other method you prefer.
+  * Choose to install the [Official TWRP app](https://twrp.me/app/) when asked. Please note that you might need to download and install the app yourself after rebooting into LineageOS.
+  * Swipe to Flash the device
 * Root the device
-  * Choose if you want to [root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device. The answer is Yes!
-  * It will give you full admin right on the Operation System. This is necessary, otherwise the Firewall AFWall+ from F-Droid will not work.
-* Swipe to Flash the device
-* Reboot: Choose `Reboot System`
-### 6.3.6 Please lock the bootloader message
-* When the folloging message comes, you can ignore it and wait for Lineage:<br>
+  * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the divice to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work. 
+  * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the `arm64` package.
+  * This [tutorial](https://www.theandroidsoul.com/how-to-flash-supersu-using-twrp-recovery-and-root-any-android-device/) might be helpful.
+### 6.3.7 Please lock the bootloader message
+* When the following message comes, you can ignore it and wait for Lineage:<br>
   `Your device software can't be checked for corruption. Please lock the bootloader.`<br>
   `Visit the link on another device:`<br>
   [g.co/ABH](https://support.google.com/android/answer/6185381?visit_id=0-636592454939125254-1747999050&p=verified_boot&rd=1)
 ***
-# 7. F-droid
-* Install the free online app store [F-droid](f-droid.org).
+# 7. F-Droid
+* Install the free online app store [F-Droid](f-droid.org).
 * In `Settings` enable the option `Grey out anti-feature apps`.
-## 7.1 Firefox Klar
+## 7.1 File Manager
+Useful [File Manager](https://f-droid.org/en/packages/com.simplemobiletools.filemanager/) with [Apache License, Version 2.0](https://www.gnu.org/licenses/license-list.html#apache2).
+## 7.2 Firefox Klar
 The Mozilla Firefox Klar browser protects your privacy.
-## 7.2 QR Scanner
+## 7.3 QR Scanner
 The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeScanner/) is under a free [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
+## 7.4 Termux
+[Termux](https://f-droid.org/en/packages/com.termux/) is a Linux Terminal emulator with command shell under [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).# 
