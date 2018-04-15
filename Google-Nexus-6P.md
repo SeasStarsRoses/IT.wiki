@@ -61,8 +61,10 @@ Enable Developer Mode on Smartphone:<br>
 On you Linux Laptop run the following commands.<br>
 * Launch adb server: `sudo adb start-server`.
 * List your smartphone: `sudo adb devices`.
-* Get a shell: `sudo adb shell`. You need to confirm on your device.
-* Get root: `sudo adb root`. You need to confirm on your device.
+* Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
+* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
+* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
+* Copy a file from Laptop to Smartphone `Download directory`: sudo adb push <filename> /storage/self/primary/Download
 * Remount for write rights: `sudo adb remount`.
 ***
 # 6. Lineage
