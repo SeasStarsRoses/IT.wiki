@@ -27,10 +27,12 @@
     - [6.3.7 Please lock the bootloader message](#637-please-lock-the-bootloader-message)
   - [6.4 Updates](#64-updates)
 - [7. F-Droid](#7-f-droid)
-    - [7.1 File Manager](#71-file-manager)
-    - [7.2 Firefox Klar](#72-firefox-klar)
-    - [7.3 QR Scanner](#73-qr-scanner)
-    - [7.4 Termux](#74-termux)
+    - [7.1 Calendar](#71-calendar)
+    - [7.2 File Manager](#72-file-manager)
+    - [7.3 Firefox Klar](#73-firefox-klar)
+    - [7.4 QR Scanner](#74-qr-scanner)
+    - [7.5 Termux](#75-termux)
+    - [7.6 Text](#75-text-edit)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -62,8 +64,8 @@ Enable Developer Mode on Smartphone:<br>
 On you Linux Laptop run the following commands.<br>
 * Launch adb server: `sudo adb start-server`.
 * List your smartphone: `sudo adb devices`.
-* Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
 * Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
+* Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
 * Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
 * Copy a file from Laptop to Smartphone `Download directory`: sudo adb push <filename> /storage/self/primary/Download
 * Remount for write rights: `sudo adb remount`.
@@ -164,11 +166,16 @@ On your smartphone:<br>
 # 7. F-Droid
 * Install the free online app store [F-Droid](f-droid.org).
 * In `Settings` enable the option `Grey out anti-feature apps`.
-## 7.1 File Manager
-Useful [File Manager](https://f-droid.org/en/packages/com.simplemobiletools.filemanager/) with [Apache License, Version 2.0](https://www.gnu.org/licenses/license-list.html#apache2).
-## 7.2 Firefox Klar
+## 7.1 Calendar
+The [Calendar](https://f-droid.org/en/packages/com.simplemobiletools.calendar/) app by Tibor Kaputa can be used offline.
+## 7.2 File Manager
+* Useful [File Manager](https://f-droid.org/en/packages/com.simplemobiletools.filemanager/) with [Apache License, Version 2.0](https://www.gnu.org/licenses/license-list.html#apache2).
+* For example this app can unzip files
+## 7.3 Firefox Klar
 The Mozilla Firefox Klar browser protects your privacy.
-## 7.3 QR Scanner
+## 7.4 QR Scanner
 The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeScanner/) is under a free [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
-## 7.4 Termux
+## 7.5 Termux
 [Termux](https://f-droid.org/en/packages/com.termux/) is a Linux Terminal emulator with command shell under [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).# 
+## 7.6 Text Edit
+[Text Edit](https://f-droid.org/en/packages/org.paulmach.textedit/) edits simple text files. Unfortunately this app is not recommended for large files.
