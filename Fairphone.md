@@ -7,6 +7,13 @@ TABLE OF CONTENTS<br>
   - [2.3 IceCatMobile](#22-icecatmobild)
 - [3. Unknown Sources](#3-unknown-sources)
 - [4. Lineage](#4-lineage)
+- [5. Backup](#5-backup)
+  - [5.1 Calendar](#51-calendar)
+  - [5.2 Camera](#52-camera)
+  - [5.3 Contacts](#53-contacts)
+  - [5.4 Open Camera](#54-open-camera)
+  - [5.5 Simple Task Cloudless](#55-simple-task-cloudless)
+  - [5.6 Text Edit](#56-text-edit)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.
@@ -43,6 +50,24 @@ When there is a new update available, download and install it:
 ** Select the file `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`, for example from `/sdcard/Download/` or `/data/lineageos_updates`.
 ** Switch the signature verification option off.
 ** Swipe to confirm flash
-
-
+***
+# 5. Backup
+An easy way is to backup data to the SD-Card.
+## 5.1 Calendar
+In the `Simple Calendar` app choose `Settings` :arrow_right: `Export events to a .ics file`. Export to the `Internal` storage root folder where you should have write rights. Then copy the file to your SD card.
+## 5.2 Camera
+Copy pictures from `FP2` :arrow_right: `DCIM` :arrow_right: `Camera` to SD-Card.
+## 5.3 Contacts
+In the `Simple Contacts` app choose `Settings` :arrow_right: `Export contacts to a .vcf file`. Export to the `Internal` storage root folder where you should have write rights. Then copy the file to your SD card.
+## 5.2 Open Camera
+Copy pictures from `FP2` :arrow_right: `DCIM` :arrow_right: `OpenCamera` to SD-Card.
+## 5.5 Simple Task Cloudless
+With the `Storage & USB tool` in `Settings` copy
+* From: `Internal Storage` :arrow_right: `Explore` :arrow_right: `data` :arrow_right: `nt.mpcjannsen.simpletask` :arrow_right: `todo.txt` and `done.txt`.
+* To: SD-Card.
+## 5.6 Text Edit
+Copy
+* from `Internal storage` :arrow_right: Explore :arrow_right: Texte 
+* to SD card
+You can also check in `Text Edit` where the text files are located.
 
