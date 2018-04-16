@@ -13,9 +13,9 @@
   - [5.2 adb](#52-adb)
 - [6. Lineage](#6-lineage)
   - [6.1 Downloads](#61-downloads)
-    - [6.1.1 Lineage](6.1.1-lineage)
-    - [6.1.2 Root Access](6.1.2-root-access)
-    - [6.1.3 TWRP](6.1.3-twrp)
+    - [6.1.1 Lineage](#611-lineage)
+    - [6.1.2 Root Access](#612-root-access)
+    - [6.1.3 TWRP](#613-twrp)
   - [6.2 Installation](#62-installation)
   - [6.3 TWRP](#63-twrp)
     - [6.3.1 Install](#631-install)
@@ -25,6 +25,7 @@
     - [6.3.5 Flash Device](#635-flash-device)
     - [6.3.6 Installing LineageOS](#636-installing-lineageos)
     - [6.3.7 Please lock the bootloader message](#637-please-lock-the-bootloader-message)
+  - [6.4 Updates](#64-updates)
 - [7. F-Droid](#7-f-droid)
     - [7.1 File Manager](#71-file-manager)
     - [7.2 Firefox Klar](#72-firefox-klar)
@@ -82,8 +83,9 @@ License: https://commons.wikimedia.org/wiki/Commons:Licensing<br>
 ***
 ## 6.1 Downloads
 ### 6.1.1 Lineage
-Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/angler) version, for example `lineage-15.1-yyyymmdd-nightly-angler-signed.zip`.<br>
-`yyyy` is the year, `mm` the month and `dd` the day.<br> 
+* Download the newest Lineage [Nexus 6P angler](https://download.lineageos.org/angler) version, for example `lineage-15.1-yyyymmdd-nightly-angler-signed.zip`.
+* `yyyy` is the year, `mm` the month and `dd` the day.
+* Verify the checksum as soon as possible. For example copy the downloaded file from your smartphone to your Linux Laptop an run the command `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`. Compare the result with the one shown on the web site at the `sha256` link.
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
 ### 6.1.2 Root Access
@@ -155,6 +157,9 @@ On your smartphone:<br>
   `Your device software can't be checked for corruption. Please lock the bootloader.`<br>
   `Visit the link on another device:`<br>
   [g.co/ABH](https://support.google.com/android/answer/6185381?visit_id=0-636592454939125254-1747999050&p=verified_boot&rd=1)
+## 6.4 Updates
+* Check for updates them regularly in `Settings` :arrow_right: `System` :arrow_right: `About phone` :arrow_right: `LineageOS updates`.
+* When available `Download` and `Install`.
 ***
 # 7. F-Droid
 * Install the free online app store [F-Droid](f-droid.org).
