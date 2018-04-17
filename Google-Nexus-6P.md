@@ -6,7 +6,9 @@
 - [3. Infos](#2-infos)
   - [3.1 Technical Specification](#31-technical-specification)
   - [3.2 Wiki](#32-wiki)
-  - [3.3 Support](+33-support)
+  - [3.3 Support](#33-support)
+  - [3.4 Tutorial](#34-tutorial) 
+  - [3.5 xda developers](#35-xda-developers)
 - [4. Delivery](#4-delivery)
 - [5. Android Debug Bridge (adb)](#5-android-debug-bridge-adb)
   - [5.1 Developer Mode](#51-developer-mode)
@@ -28,12 +30,23 @@
   - [6.4 SIM Card](#64-sim-card)
   - [6.5 Updates](#65-updates)
 - [7. F-Droid](#7-f-droid)
-    - [7.1 Calendar](#71-calendar)
-    - [7.2 File Manager](#72-file-manager)
-    - [7.3 Firefox Klar](#73-firefox-klar)
-    - [7.4 QR Scanner](#74-qr-scanner)
-    - [7.5 Termux](#75-termux)
-    - [7.6 Text](#75-text-edit)
+    - [Amaze](#amaze)    
+    - [Calendar](#calendar)
+    - [Conversations](#conversations)
+    - [File Manager](#file-manager)
+    - [Firefox Klar](#firefox-klar)
+    - [K-9 Mail](#k-9-mail)
+    - [Open Camera](#open-camera)
+    - [Open Note Scanner](#open-note-scanner)     
+    - [OsmAnd+](#Osmand+)
+    - [QR Scanner](#qr-scanner)
+    - [QuickDic](#quickdic)
+    - [Simple Calendar](#simple-calendar)
+    - [Simple Draw](#simple-draw)
+    - [Simpletask](#simpletask)
+    - [Termux](#termux)
+    - [Text](#text-edit)
+    - [Weather](#weather)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
@@ -50,9 +63,10 @@ The device is described in [Wikipedia](https://en.wikipedia.org/wiki/Nexus_6P).
 There is support from the manufacturer [Huawei](https://consumer.huawei.com/en/support/phones/nexus-6p/)
 ## 3.4 Tutorial
 Heisenberg wrote the following [tutorial ](https://forum.xda-developers.com/nexus-6p/general/guides-how-to-guides-beginners-t3206928).
+3.5 xda developers
+The device and its rooting is described at [xda developers](https://forum.xda-developers.com/nexus-6p/orig-development/rom-lineageos-15-0-nexus-6p-angler-t3716789/)
 ***
 # 4. Delivery
-## 4.1 Language]
 The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
 ***
 # 5. Android Debug Bridge (adb)
@@ -93,7 +107,14 @@ License: https://commons.wikimedia.org/wiki/Commons:Licensing<br>
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
 ### 6.1.2 Root Access
-Download [addonsu-14.1-arm64-signed.zip](https://download.lineageos.org/extras).
+* Download [addonsu-15.1-arm64-signed.zip](https://download.lineageos.org/extras).
+* How can you know if your device is rooted? 
+    * Open a terminal client on the phone.
+    * If you see a `#`, then the phone has root access and is in superuser mode.
+    * If when opening the terminal you see a `$` then the phone is not in superuser mode, but that doesn't mean that it has not been rooted.
+    * Type `su`. If the device has been rooted, the next line will display a `#` signifying that you have root access and the device is ready for superuser commands. If it has not been rooted, then the terminal will not recognize the `su` command. 
+    * See [Is my phone rooted?](http://www.mobile-spy.com/blog/is-my-phone-rooted/)  
+* When your device is rooted, the you can enable and disable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.
 ### 6.1.3 TWRP
 Download:<br>
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefix Klar` or `IceCatMobile` to your device.<br>
@@ -153,9 +174,10 @@ On your smartphone:<br>
   * Choose to install the [Official TWRP app](https://twrp.me/app/) when asked. Please note that you might need to download and install the app yourself after rebooting into LineageOS.
   * Swipe to Flash the device
 * Root the device
-  * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the divice to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work. 
+  * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work. 
   * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the `arm64` package.
   * This [tutorial](https://www.theandroidsoul.com/how-to-flash-supersu-using-twrp-recovery-and-root-any-android-device/) might be helpful.
+  * Enable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.
 ### 6.3.7 Please lock the bootloader message
 * When the following message comes, you can ignore it and wait for Lineage:<br>
   `Your device software can't be checked for corruption. Please lock the bootloader.`<br>
@@ -174,16 +196,43 @@ On your smartphone:<br>
 # 7. F-Droid
 * Install the free online app store [F-Droid](f-droid.org).
 * In `Settings` enable the option `Grey out anti-feature apps`.
-## 7.1 Calendar
+## Amaze
+[Amaze](https://f-droid.org/en/packages/com.amaze.filemanager/) is a useful file manager.
+## Calendar
 The [Calendar](https://f-droid.org/en/packages/com.simplemobiletools.calendar/) app by Tibor Kaputa can be used offline.
-## 7.2 File Manager
+## Conversations
+[Conversations](https://f-droid.org/en/packages/eu.siacs.conversations/) from the Chaos Computer Club is for anonymous chats.
+## File Manager
 * Useful [File Manager](https://f-droid.org/en/packages/com.simplemobiletools.filemanager/) with [Apache License, Version 2.0](https://www.gnu.org/licenses/license-list.html#apache2).
 * For example this app can unzip files
-## 7.3 Firefox Klar
+## Firefox Klar
 The Mozilla Firefox Klar browser protects your privacy.
-## 7.4 QR Scanner
+## K-9 Mail
+[K-9 Mail](https://f-droid.org/en/packages/com.fsck.k9/) is a useful email client.
+## Open Note Scanner
+The [Open Note Scanner](https://f-droid.org/en/packages/com.todobom.opennotescanner/) app can photograph a page on a table very well. The focus is automatically so that you are getting the page and not the table. :smiley:
+## Open Camera
+[Open Camera](https://f-droid.org/en/packages/net.sourceforge.opencamera/) is a feature rich camera application.
+## OsmAnd+
+* [OsmAnd+](https://f-droid.org/en/packages/net.osmand.plus/) means OSM Automated Navigation Directions. 
+* The app is using Open Streetmap maps.
+* According to f-droid, the app has the [antifeatures](https://f-droid.org/wiki/page/net.osmand.plus): NonFreeAdd, NonFreeAssets and NonFreeNet.
+* In `Settings` :arrow_forward: `Navigation Settings` 
+  * You can choose between Car, Bycicle and Pedestrian.
+  * Set `Turn Screen On` to a value like for example `30 seconds`, otherwise the screen will be always displayed and you might run out of power after a while.
+## QR Scanner
 The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeScanner/) is under a free [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
-## 7.5 Termux
+## QuickDic
+[QuickDic](https://f-droid.org/en/packages/de.reimardoeffinger.quickdic/) is an offline translation dictionary.
+## Simple Calendar
+The [Simple Calendar](https://f-droid.org/en/packages/com.simplemobiletools.calendar/) app from Tibor Caputa can be used offline. The source code is under a [Apache License 2.0](https://www.gnu.org/licenses/license-list.html#apache2).
+## Simple Draw
+[Simple Draw](https://f-droid.org/en/packages/com.simplemobiletools.draw/) from Tibor Kaputa lets you paint on the screen.
+## Simpletask
+[Simpletask](https://f-droid.org/en/packages/nl.mpcjanssen.simpletask/) is a Todo list manager working according to the Getting Things Dond (GDT) methodology.
+## Termux
 [Termux](https://f-droid.org/en/packages/com.termux/) is a Linux Terminal emulator with command shell under [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).# 
-## 7.6 Text Edit
+## Text Edit
 [Text Edit](https://f-droid.org/en/packages/org.paulmach.textedit/) edits simple text files. Unfortunately this app is not recommended for large files.
+## Weather
+[Weather](https://f-droid.org/en/packages/org.secuso.privacyfriendlyweather/) shows weather information and forecast provided by [Open Weather Map](http://openweathermap.org/).
