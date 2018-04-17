@@ -8,11 +8,9 @@
   - [3.2 Wiki](#32-wiki)
   - [3.3 Support](+33-support)
 - [4. Delivery](#4-delivery)
-  - [4.1 Language](#41-language)
-  - [4.2 SIM Card](#42-sim-card)
-- [5. Backup](#5-backup)
+- [5. Android Debug Bridge (adb)](#5-android-debug-bridge-adb)
   - [5.1 Developer Mode](#51-developer-mode)
-  - [5.2 adb](#52-adb)
+  - [5.2 Run](#52-run)
 - [6. Lineage](#6-lineage)
   - [6.1 Downloads](#61-downloads)
     - [6.1.1 Lineage](#611-lineage)
@@ -27,7 +25,8 @@
     - [6.3.5 Flash Device](#635-flash-device)
     - [6.3.6 Installing LineageOS](#636-installing-lineageos)
     - [6.3.7 Please lock the bootloader message](#637-please-lock-the-bootloader-message)
-  - [6.4 Updates](#64-updates)
+  - [6.4 SIM Card](#64-sim-card)
+  - [6.5 Updates](#65-updates)
 - [7. F-Droid](#7-f-droid)
     - [7.1 Calendar](#71-calendar)
     - [7.2 File Manager](#72-file-manager)
@@ -55,18 +54,15 @@ Heisenberg wrote the following [tutorial ](https://forum.xda-developers.com/nexu
 # 4. Delivery
 ## 4.1 Language]
 The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
-## 4.2 SIM Card
-The Smartphone has a `Single Nano SIM slot` according to the [Specification](https://support.google.com/nexus/answer/6102470?hl=en&ref_topic=3415518).
-When the SIM card does not get recognized the following Entry on the xdadevelopers Forum [Nexus 6P Q&A, Help & Troubleshooting](https://forum.xda-developers.com/nexus-6p/help/sim-card-recognized-t3253348) might help.
 ***
-# 5. Backup
+# 5. Android Debug Bridge (adb)
 ## 5.1 Developer Mode
 Enable Developer Mode on Smartphone:<br>
 * Click seven times at `Settings -> About phone -> Build number`
 * A message shows up like: `You are now a developer` or `Developer mode has been enabled`
 * Enable USB Debugging on Smartphone: Choose `Settings ->  Developer Options -> USB debugging -> on`
 * To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
-## 5.2 ADB
+## 5.2 Run
 On you Linux Laptop run the following commands.<br>
 * Launch adb server: `sudo adb start-server`.
 * List your smartphone: `sudo adb devices`.
@@ -165,7 +161,13 @@ On your smartphone:<br>
   `Your device software can't be checked for corruption. Please lock the bootloader.`<br>
   `Visit the link on another device:`<br>
   [g.co/ABH](https://support.google.com/android/answer/6185381?visit_id=0-636592454939125254-1747999050&p=verified_boot&rd=1)
-## 6.4 Updates
+## 6.4 SIM Card
+* The Smartphone has a `Single Nano SIM slot` according to the [Specification](https://support.google.com/nexus/answer/6102470?hl=en&ref_topic=3415518).
+* When the SIM card does not get recognized see the xdadevelopers Forum:
+  * The problem is discussed on the Forum question [Sim card not recognized?](https://forum.xda-developers.com/nexus-6p/help/sim-card-recognized-t3253348).
+  * A solution is given at the documentation [LineageOS 15.1 for Nexus 6P (angler)](https://forum.xda-developers.com/nexus-6p/orig-development/rom-lineageos-15-0-nexus-6p-angler-t3716789/):<br>
+`There's an issue happening to some people on custom oreo roms. The first boot after flashing rom your sim card might not be detected. It's easy to fix. Just go to lockscreen security settings and change it to 'none' and then reboot. Then you can change it back to whatever you want. This only happens one time when you first flash oreo.`
+## 6.5 Updates
 * Check for updates them regularly in `Settings` :arrow_right: `System` :arrow_right: `About phone` :arrow_right: `LineageOS updates`.
 * When available `Download` and `Install`.
 ***
