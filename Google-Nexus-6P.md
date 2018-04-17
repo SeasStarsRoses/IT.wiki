@@ -8,6 +8,8 @@
   - [3.2 Wiki](#32-wiki)
   - [3.3 Support](+33-support)
 - [4. Delivery](#4-delivery)
+  - [4.1 Language](#41-language)
+  - [4.2 SIM Card](#42-sim-card)
 - [5. Backup](#5-backup)
   - [5.1 Developer Mode](#51-developer-mode)
   - [5.2 adb](#52-adb)
@@ -51,7 +53,11 @@ There is support from the manufacturer [Huawei](https://consumer.huawei.com/en/s
 Heisenberg wrote the following [tutorial ](https://forum.xda-developers.com/nexus-6p/general/guides-how-to-guides-beginners-t3206928).
 ***
 # 4. Delivery
+## 4.1 Language]
 The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
+## 4.2 SIM Card
+The Smartphone has a `Single Nano SIM slot` according to the [Specification](https://support.google.com/nexus/answer/6102470?hl=en&ref_topic=3415518).
+When the SIM card does not get recognized the following Entry on the xdadevelopers Forum [Nexus 6P Q&A, Help & Troubleshooting](https://forum.xda-developers.com/nexus-6p/help/sim-card-recognized-t3253348) might help.
 ***
 # 5. Backup
 ## 5.1 Developer Mode
