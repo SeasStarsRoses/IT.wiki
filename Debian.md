@@ -4,10 +4,11 @@
 - [1. Scanning](#1-scanning)
   - [1.1 Simple Scan](#11-simple-scan)
   - [1.2 XSane Image Scanner](#12-xsane-image-scanner)
-- [2. OCR](#2-ocr)
-  - [2.1 Tesseract.ocr](#21-tesseract-ocr)
-  - [2.2 Lios](#22-lios)
-  - [2.3 gImageReader](#23-gimagereader)
+- [2. Concatenation with the PDF toolkit](#2-concatenation-with-the-pdf-toolkit)
+- [3. OCR](#3-ocr)
+  - [3.1 Tesseract.ocr](#31-tesseract-ocr)
+  - [3.2 Lios](#32-lios)
+  - [3.3 gImageReader](#33-gimagereader)
 ***
 # 1. Scanning
 ## 1.1 Simple Scan
@@ -15,6 +16,10 @@ With `Simple Scan` you can scan several pages, crop them and save them as PDF. T
 ## 1.2 XSane Image Scanner
 The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https://www.scantips.com/basics04.html) with `300 DPI` and `Line Art`. You can use it for texts with the following options:
 * Main screen
+  * `Number of pages to scan`. Choose: 
+    * 1 for manual
+    * n for Automatic Document Feeder (ADF)
+  * `Selects the scan source, such as document feeder`: Choose `Auto` or `ADF`
   * `Browse for image filename`: Choose this button to select a filename.
   * `Target icon`: `Viewer`. This will let you view the scanned image, turn it and save as PDF.
   * `Type`: `PDF`
@@ -25,18 +30,26 @@ The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https:
   * Use the buttons to turn the image.
   * Save it as PDF using `File` :arrow_right: `Save image`.
   * Close `Viewer` to scan the next page.
-# 2. OCR
-## 2.1 Tesseract-ocr
+***
+# 2. Concatenation with the PDF toolkit
+* The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
+* [Features](https://linuxaria.com/recensioni/work-with-pdf-on-linux-with-pdftk): The PDF Toolkit is an open source cross-platform tool for manipulating PDF documents. pdftk is capable of splitting, merging, encrypting, decrypting, uncompressing, recompressing, and repairing PDFs.
+* Installation: `sudo apt-get install pdftk`
+* [Concatenate two files](https://stackoverflow.com/questions/2507766/merge-convert-multiple-pdf-files-into-one-pdf): `pdftk file1.pdf file2.pdf cat output all.pdf`
+* `Syntax`: http://web.mit.edu/outland/arch/sun4x_58/build/pdftk-1.12/pdftk.1.html
+***
+# 3. OCR
+## 3.1 Tesseract-ocr
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>
 Copyright: https://commons.wikimedia.org/wiki/File:TesseractLogo.png
 [Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).
-## 2.2 Lios
+## 3.2 Lios
 * [Lios](https://sourceforge.net/projects/lios/) is a free and open source software for converting print into text using a scanner or camera. It can also produce text from other sources. Such as images, Pdf, or screenshot. Lios is released under GPL3 licence.<br>
 * The official Debian packages include `Lios`. You do not need to install it via shell, there is a graphical way via `Software`.
 * Lios cannot read German Umlaute, so the German language has to be installed first to get better results.
 * Rectangles can be defined where the software is searching for text.
 * `LIOS` is using `Tesseract-ocr` as OCR engine.
-## 2.3 gImageReader
+## 3.3 gImageReader
 * [gImageReader](https://github.com/manisandro/gImageReader) is a simple frontent for `tesseract-ocr`.
 * It is a free software under the [GNU General Public License v3.0](https://github.com/manisandro/gImageReader/blob/master/COPYING).
 * It is available in the officially [Debian repositories](https://packages.debian.org/unstable/main/gimagereader).
