@@ -277,12 +277,14 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
 * According to Liapp on Google App store reviews: [Works perfectly on my Nexus 6P](https://play.google.com/store/apps/details?id=de.cm.liapp&showAllReviews=true).
 * The [Liapp code](https://github.com/CMKlug/Liapp) is on GitHub.
 * Configuration
-  * Google Nexus P6 `Settings`
-    * Set `Apps & notifications` :arrow_right: `Liapp` :arrow_right: `Permission` :arrow_right: `storage`.
-    * `Security & Privacy` :arrow_right: `Privacy Guard` 
-      * Switch off the option `Enabled by default` to make sure that the  from Lineage does not block the Liapp app.
-      * Make sure that in the line with the `Liapp` app the `Privacy Guard` Icon is switched off, which means grey.
-    * Enable Near Field Communication (NFC) in `Connected devices` :arrow_right: `NFC`.
+  * Google Nexus P6
+    * `Settings`
+      * Set `Apps & notifications` :arrow_right: `Liapp` :arrow_right: `Permission` :arrow_right: `storage`.
+      * `Security & Privacy` :arrow_right: `Privacy Guard` 
+        * Switch off the option `Enabled by default` to make sure that the  from Lineage does not block the Liapp app.
+        * Make sure that in the line with the `Liapp` app the `Privacy Guard` Icon is switched off, which means grey.
+      * Enable Near Field Communication (NFC) in `Connected devices` :arrow_right: `NFC`.
+    * When you are using a Firewall, make sure that it does not block Liapp or NFC.
   * Liapp `Settings`
     * Switch off the `Fast Scan` option.
     * Enable `Debugmode`.
