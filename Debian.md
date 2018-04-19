@@ -12,17 +12,17 @@
 ***
 # 1. Scanning
 ## 1.1 Simple Scan
-With `Simple Scan` you can scan several pages, crop them and save them as PDF. The tool is good for quick scans.
+With `Simple Scan` you can scan several pages, crop them and save them as PDF. The tool is good for quick scans. Documents can be saved as `PDF`, `JPF` and `PNG`.
 ## 1.2 XSane Image Scanner
 The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https://www.scantips.com/basics04.html) with `300 DPI` and `Line Art`. You can use it for texts with the following options:
 * Main screen
   * `Number of pages to scan`. Choose: 
     * 1 for manual
     * n for Automatic Document Feeder (ADF)
-  * `Selects the scan source, such as document feeder`: Choose `Auto` or `ADF`
+  * `Selects the scan source, such as document feeder`: Choose `Auto` or `ADF`.
   * `Browse for image filename`: Choose this button to select a filename.
   * `Target icon`: `Viewer`. This will let you view the scanned image, turn it and save as PDF.
-  * `Type`: `PDF`
+  * `Type`: Set `PDF` as default. When you are using PNG like Tesseract that set `PNG`.
   * `Scan Mode`: `Lineart`
   * `Set Scan Resolution`: `300`
 * `Settings`: Choose a Directory `Preferences` :arrow_right: `Save` :arrow_right: `Temporary Directory`.
@@ -39,10 +39,18 @@ The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https:
 * `Syntax`: http://web.mit.edu/outland/arch/sun4x_58/build/pdftk-1.12/pdftk.1.html
 ***
 # 3. OCR
+| <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>         | 
+| ------------- |
+| Copyright: [https://commons.wikimedia.org/wiki/File:TesseractLogo.png](https://commons.wikimedia.org/wiki/File:TesseractLogo.png)     | 
+***
 ## 3.1 Tesseract-ocr
-<a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>
-Copyright: https://commons.wikimedia.org/wiki/File:TesseractLogo.png
-[Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).
+[Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).<br<
+The [Command-Line usage](https://github.com/tesseract-ocr/tesseract/wiki/Command-Line-Usage) is described in GitHub. <br>
+To read the text from a file `input.png` to an output file `output.txt` use: `tesseract input.png output`.<br>
+Language support:
+* English: `tesseract input.png english -l eng`  
+* German: `tesseract input.png german -l deu`
+* [How to run tesseract with multiple languages one time](https://stackoverflow.com/questions/24379781/tesseract-how-to-run-tesseract-with-multiple-languages-one-time#27602888)
 ## 3.2 Lios
 * [Lios](https://sourceforge.net/projects/lios/) is a free and open source software for converting print into text using a scanner or camera. It can also produce text from other sources. Such as images, Pdf, or screenshot. Lios is released under GPL3 licence.<br>
 * The official Debian packages include `Lios`. You do not need to install it via shell, there is a graphical way via `Software`.
