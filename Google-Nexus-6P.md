@@ -61,6 +61,8 @@
   - [5.1 Racoon](#51-racoon)
   - [5.2 Liapp](#52-liapp)
 - [6. Backup](#6-backup)
+  - [6.1 Prepare](#61-prepare)
+  - [6.2 Compress](#62-copy)
 ***
 # 1. Initiation
 ## 1.1 Disclaimer
@@ -97,7 +99,7 @@ On you Linux Laptop run the following commands.<br>
 * Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
 * Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
 * Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
-* Copy a file from Laptop to Smartphone `Download directory`: sudo adb push <filename> /storage/self/primary/Download
+* Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
 * Remount for write rights: `sudo adb remount`.
 ***
 # 3. Lineage
@@ -205,7 +207,10 @@ On your smartphone:<br>
 `There's an issue happening to some people on custom oreo roms. The first boot after flashing rom your sim card might not be detected. It's easy to fix. Just go to lockscreen security settings and change it to 'none' and then reboot. Then you can change it back to whatever you want. This only happens one time when you first flash oreo.`
 ## 3.5 Updates
 * Check for updates them regularly in `Settings` :arrow_right: `System` :arrow_right: `About phone` :arrow_right: `LineageOS updates`.
-* When available `Download` and `Install`.
+* When available 
+  * Make a back of your data
+  * `Download` and `Install` (Your apps survive this usually :smiley:).
+* Root your device again
 ***
 # 4. F-Droid
 * Install the free online app store [F-Droid](f-droid.org).
@@ -295,10 +300,15 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
     * Wait until you hear vibration or sound again.
 * Thank you Marcel Klug for this awesome software!
 # 6. Backup
-Before performing an update of LineageOS back up your data on your laptop.<br>
+## 6.1 Prepare
 For example copy everything to the folder `System/Internal/Backup`.
 * Calendar: 
-** Choose `Settings` :arrow_right: `Export events to an .ics file`.
-** Select the option `Export past events too`
-** Choose all options shown in `Include event types`.
+  * Choose `Settings` :arrow_right: `Export events to an .ics file`.
+  * Select the option `Export past events too`
+  * Choose all options shown in `Include event types`.
 * Contacts: Choose `Settings` :arrow_right: `Export contacts to a .vcf file`.
+* Open Camera: The pictures are stored at `Internal/DCIM/OpenCamera`.
+* Simpletask: Choose `Share` :arrow_right: `Editor` when you have `Text Editor` installed.
+* Text Editor: Save you texts, e.g. todo.txt.
+## 6.2 Copy
+Copy the directory with its contents to your laptop using `adb`.
