@@ -60,6 +60,7 @@
 - [5. Google App Store](#5-google-app-store)
   - [5.1 Racoon](#51-racoon)
   - [5.2 Liapp](#52-liapp)
+- [6. Backup](#6-backup)
 ***
 # 1. Initiation
 ## 1.1 Disclaimer
@@ -293,3 +294,11 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
     * Hold back of smartphone to the sensor until you hear a vibration or sound.
     * Wait until you hear vibration or sound again.
 * Thank you Marcel Klug for this awesome software!
+# 6. Backup
+Before performing an update of LineageOS back up your data on your laptop.<br>
+For example copy everything to the folder `System/Internal/Backup`.
+* Calendar: 
+** Choose `Settings` :arrow_right: `Export events to an .ics file`.
+** Select the option `Export past events too`
+** Choose all options shown in `Include event types`.
+* Contacts: Choose `Settings` :arrow_right: `Export contacts to a .vcf file`.
