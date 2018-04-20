@@ -4,12 +4,12 @@
 - [1. Initiaton](#1-initiation)
   - [1.1 Disclaimer](#11-disclaimer)
   - [1.2 About](#12-about)
-  - [1.3 Infos](#13-infos)
-  - [1.4 Technical Specification](#14-technical-specification)
-    - [1.4.1 Wiki](#141-wiki)
-    - [1.4.2 Support](#142-support)
-    - [1.4.3 Tutorial](#143-tutorial) 
-    - [1.4.4 xda developers](#144-xda-developers)
+  - [1.3 Technical Specification](#13-technical-specification)
+    - [1.3.1 Wiki](#131-wiki)
+    - [1.3.2 Support](#132-support)
+    - [1.3.3 Tutorial](#133-tutorial) 
+    - [1.3.4 xda developers](#134-xda-developers)
+    - [1.3.5 Near Field Communication](#135-near-field-communication)
   - [1.5 Delivery](#15-delivery)
 - [2. Android Debug Bridge (adb)](#2-android-debug-bridge-adb)
   - [2.1 Developer Mode](#21-developer-mode)
@@ -71,18 +71,19 @@ Installing Lineage on your smartphone might lead to a data loss or hardware dama
 ## 1.2 About
 Here you can find informations about the smartphone Google Nexus 6P from the manufacturer Huawei.
 ***
-## 1.3 Infos
-### 1.3.1 Technical Specification
+## 1.3 Technical Specification
 The [technical specifications](https://support.google.com/nexus/answer/6102470?hl=en&ref_topic=3415518) are from Google Support.
-### 1.3.2 Wiki
+### 1.3.1 Wiki
 The device is described in [Wikipedia](https://en.wikipedia.org/wiki/Nexus_6P).
-### 1.3.3 Support
+### 1.3.2 Support
 There is support from the manufacturer [Huawei](https://consumer.huawei.com/en/support/phones/nexus-6p/)
-### 1.3.4 Tutorial
-Heisenberg wrote the following [tutorial ](https://forum.xda-developers.com/nexus-6p/general/guides-how-to-guides-beginners-t3206928).
-### 1.3.5 xda developers
+### 1.3.3 Tutorial
+Mr. Heisenberg wrote the following [tutorial ](https://forum.xda-developers.com/nexus-6p/general/guides-how-to-guides-beginners-t3206928).
+### 1.3.4 xda developers
 The device and its rooting is described at [xda developers](https://forum.xda-developers.com/nexus-6p/orig-development/rom-lineageos-15-0-nexus-6p-angler-t3716789/)
-### 1.3.6 Delivery
+### 1.3.5 Near Field Communication
+[Does the Nexus 6P have Near Field Communication (NFC)?](https://www.mobilefun.co.uk/blog/2015/11/does-the-nexus-6p-have-nfc/). Yes! The transmitter used for NFC is in the big black bar on the back of the phone, allowing signals to easily escape the otherwise metallic construction of the phone.
+## 1.5 Delivery
 The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
 ***
 # 2. Android Debug Bridge (adb)
