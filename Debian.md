@@ -5,6 +5,7 @@
   - [1.1 Scanner](#11-scanner)
     - [1.1.1 Simple Scan](#111-simple-scan)
     - [1.1.2 XSane Image Scanner](#112-xsane-image-scanner)
+    - [1.1.3 Sane Command Line](#113-sane-command-line)
   - [1.2 Concatenation with the PDF toolkit](#12-concatenation-with-the-pdf-toolkit)
   - [1.3. OCR](#13-ocr)
     - [1.3.1 Tesseract.ocr](#131-tesseract-ocr)   
@@ -33,7 +34,10 @@ The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https:
   * Use the buttons to turn the image.
   * Save it as PDF using `File` :arrow_right: `Save image`.
   * Close `Viewer` to scan the next page.
-***
+### 1.1.3 Sane Command Line
+With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Scanner-HOWTO/testing.html) commands:
+* Scan a page from manual tray in `tiff` format to the file `output.tiff`: `scanimage --mode Gray --format tiff > outfile.tiff`
+* Available options: `man scanimage`
 # 1.2 Concatenation with the PDF toolkit
 * The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
 * [Features](https://linuxaria.com/recensioni/work-with-pdf-on-linux-with-pdftk): The PDF Toolkit is an open source cross-platform tool for manipulating PDF documents. pdftk is capable of splitting, merging, encrypting, decrypting, uncompressing, recompressing, and repairing PDFs.
