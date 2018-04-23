@@ -36,7 +36,9 @@ The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https:
   * Close `Viewer` to scan the next page.
 ### 1.1.3 Sane Command Line
 With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Scanner-HOWTO/testing.html) commands:
-* Scan a page from manual tray in `tiff` format to the file `output.tiff`: `scanimage --mode Gray --format tiff > outfile.tiff`
+* Scan a page from manual tray in `tiff` format to the file `output.tiff`:
+  * `scanimage --mode Gray --resolution 300 --format png > outfile.png`
+  * Possible formats are e.g. `png` or `tiff`
 * Available options: `man scanimage`
 # 1.2 Concatenation with the PDF toolkit
 * The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
@@ -51,12 +53,13 @@ With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Sca
 | Copyright: [https://commons.wikimedia.org/wiki/File:TesseractLogo.png](https://commons.wikimedia.org/wiki/File:TesseractLogo.png)     | 
 ***
 ## 1.3.1 Tesseract-ocr
-[Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).<br<
+[Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).<br>
 The [Command-Line usage](https://github.com/tesseract-ocr/tesseract/wiki/Command-Line-Usage) is described in GitHub. <br>
-To read the text from a file `input.png` to an output file `output.txt` use: `tesseract input.png output`.<br>
+To read the text from a file `input.png` to an output file `output.txt` use:<br>
+`tesseract input.png output`.<br>
 Language support:
-* English: `tesseract input.png english -l eng`  
-* German: `tesseract input.png german -l deu`
+* English : `tesseract input.png output -l eng`  
+* German: `tesseract input.png output -l deu`
 * [How to run tesseract with multiple languages one time](https://stackoverflow.com/questions/24379781/tesseract-how-to-run-tesseract-with-multiple-languages-one-time#27602888)
 ## 1.3.2 Lios
 * [Lios](https://sourceforge.net/projects/lios/) is a free and open source software for converting print into text using a scanner or camera. It can also produce text from other sources. Such as images, Pdf, or screenshot. Lios is released under GPL3 licence.<br>
