@@ -10,6 +10,7 @@
     - [1.2.1 PDF](#121-pdf)
     - [1.2.2 PNG](#122-png)
     - [1.2.3 PNG to PDF](#123-png-to-pdf)
+    - [1.2.4 TXT](#124-txt)
   - [1.3. OCR](#13-ocr)
     - [1.3.1 Tesseract.ocr](#131-tesseract-ocr)   
     - [1.3.2 Lios](#132-lios)
@@ -43,19 +44,22 @@ With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Sca
   * `scanimage --mode Gray --resolution 300 --format png > outfile.png`
   * Possible formats are e.g. `png` or `tiff`
 * Available options: `man scanimage`
-# 1.2 File concatenation and conversion
-# 1.2.1 PDF
+## 1.2 File concatenation and conversion
+### 1.2.1 PDF
 * The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
 * [Features](https://linuxaria.com/recensioni/work-with-pdf-on-linux-with-pdftk): The PDF Toolkit is an open source cross-platform tool for manipulating PDF documents. pdftk is capable of splitting, merging, encrypting, decrypting, uncompressing, recompressing, and repairing PDFs.
 * Installation: `sudo apt-get install pdftk`
 * [Concatenate two files](https://stackoverflow.com/questions/2507766/merge-convert-multiple-pdf-files-into-one-pdf): `pdftk file1.pdf file2.pdf cat output all.pdf`
 * `Syntax`: http://web.mit.edu/outland/arch/sun4x_58/build/pdftk-1.12/pdftk.1.html
-# 1.2.2 PNG
+### 1.2.2 PNG
 Concatenate two files `input1.png` and `input2.png` to a file `output.png`:<br>
 `convert input1.png input1.png -append output.png`
-# 1.2.3 PNG to PDF
+### 1.2.3 PNG to PDF
 [Linuxquestions.org](https://www.linuxquestions.org/questions/linux-newbie-8/command-line-to-convert-png-to-pdf-4175519718/) describes how to convert one or more `png` files to `pdf`:<br>
 `convert input1.png input2.png output.pdf`
+### 1.2.4 TXT
+Concatenate the files `input1.txt` and `input2.txt` to the file `output.txt`:<br>
+>cat input1.txt input2.txt > output.txt
 ***
 # 1.3. OCR
 | <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>         | 
