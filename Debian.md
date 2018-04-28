@@ -41,8 +41,9 @@ The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https:
 ### 1.1.3 Sane Command Line
 With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Scanner-HOWTO/testing.html) commands:
 * Scan a page from manual tray in `tiff` format to the file `output.tiff`:
-  * `scanimage --mode Gray --resolution 300 --format png > outfile.png`
+  * `scanimage -x 210 -y 297 --mode Gray --resolution 300 --format png > outfile.png`
   * Possible formats are e.g. `png` or `tiff`
+  * Paper size A4 is 210 by 297 millimetres according to [Wikipedia](https://en.wikipedia.org/wiki/Paper_size#German_extensions "Wikipedia: Paper size, Date: 28.04.2018").
 * Available options: `man scanimage`
 ## 1.2 File concatenation and conversion
 ### 1.2.1 PDF
