@@ -9,6 +9,7 @@ TABLE OF CONTENTS<br>
 - [4. Lineage](#4-lineage)
   - [4.1 Download](#41-download)
   - [4.2 Install](#42-install)
+  - [4.3 Udpate](#43-update)
 - [5. Backup](#5-backup)
   - [5.1 Calendar](#51-calendar)
   - [5.2 Camera](#52-camera)
@@ -55,6 +56,10 @@ When there is a new update available, download and install it:
   * Select the file `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`, for example from `/sdcard/Download/` or `/data/lineageos_updates`.
   * Switch the signature verification option off.
   * Swipe to confirm flash
+## 4.3 Udpate
+* Download the newest file to your laptop from [Builds for FP2](https://download.lineageos.org/FP2 "Date: 29.04.2018").
+* Verify checksum: `sha256sum lineage-14.1-yyyymmdd-nightly-FP2-signed.zip`
+* Download the newest file to [root the Fairphone](https://eu.dl.twrp.me/FP2/ "Date: 29.04.2018").
 ***
 # 5. Backup
 An easy way is to backup data to the SD-Card.
