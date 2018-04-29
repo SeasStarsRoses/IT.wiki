@@ -309,7 +309,9 @@ For example copy everything to the folder `System/Internal/Backup`.
   * Choose all options shown in `Include event types`.
 * Contacts: Choose `Settings` :arrow_right: `Export contacts to a .vcf file`.
 * Open Camera: The pictures are stored at `Internal/DCIM/OpenCamera`.
-* Simpletask: Choose `Share` :arrow_right: `Editor` when you have `Text Editor` installed.
+* Simpletask: 
+  * Choose `Share` :arrow_right: `Editor` when you have `Text Editor` installed.
+  * Open a Terminal as Root and use the command `cp -R /data/data/nl.mpcjanssen.simpletask /storage/self/primary/Backup/GTD`.
 * Text Editor: Save you texts, e.g. todo.txt.
 ## 6.2 Copy
 Copy the directory with its contents to your laptop using `adb`.
