@@ -30,6 +30,7 @@
     - [3.3.7 Please lock the bootloader message](#337-please-lock-the-bootloader-message)
   - [3.4 SIM Card](#34-sim-card)
   - [3.5 Updates](#35-updates)
+  - [3.6 Restoring factory settings](#36-reset-to-factory-settings)
 - [4. F-Droid](#4-f-droid)
   - [4.1 Communication](#41-Communication)
     - [4.1.1 Conversations](#411-conversations)
@@ -103,6 +104,9 @@ On you Linux Laptop run the following commands.<br>
 * Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
 * Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
 * Remount for write rights: `sudo adb remount`.
+* [ADB Sideload](https://twrp.me/faq/ADBSideload.html "Date: 30.04.2018")
+  * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
+  * Laptop: `sudo adb sideload <filename>`
 ***
 # 3. Lineage
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
@@ -213,6 +217,12 @@ On your smartphone:<br>
   * Make a back of your data
   * `Download` and `Install` (Your apps survive this usually :smiley:).
 * Root your device again
+## 3.6 Restoring factory settings
+* Smartphone: Boot in recocery mode and in TWRP launch ADB sideload and choose the available swipe options for memory and cache.
+* Laptop
+  * Download the newest angler for Nexus 6p [factory image](https://developers.google.com/android/images#angler "Date: 30.04.18").
+  * Verify checksum using the command `sha256sum <filename>`
+  * Install the file to yous smartphone using `adb sideload`.
 ***
 # 4. F-Droid
 * Install the free online app store [F-Droid](f-droid.org).
