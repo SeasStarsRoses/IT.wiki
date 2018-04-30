@@ -124,7 +124,7 @@ On you Linux Laptop run the following commands.<br>
 * Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
 * Remount for write rights: `sudo adb remount`.
 * Restart in recovery mode: `sudo adb reboot recovery`
-* [ADB Sideload](https://twrp.me/faq/ADBSideload.html "Date: 30.04.2018)
+* [ADB Sideload](https://twrp.me/faq/ADBSideload.html "Date: 30.04.2018")
   * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
   * Laptop: `sudo adb sideload <filename>`
 ***
