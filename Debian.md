@@ -11,11 +11,14 @@
     - [1.2.2 PNG](#122-png)
     - [1.2.3 PNG to PDF](#123-png-to-pdf)
     - [1.2.4 TXT](#124-txt)
-  - [1.3. OCR](#13-ocr)
+  - [1.3 OCR](#13-ocr)
     - [1.3.1 Tesseract.ocr](#131-tesseract-ocr)   
     - [1.3.2 Lios](#132-lios)
     - [1.3.3 gImageReader](#133-gimagereader)
-- [2. Compression](#2-compression)
+  - [1.4 Compression](#14-compression)
+- [2. Android Debug Bridge (adb)](#2-android-debug-bridge-adb)
+  - [2.1 Developer Mode](#21-developer-mode)
+  - [2.2 Run](#22-run)
 ***
 # 1. Scanning
 ## 1.1 Scanner
@@ -62,7 +65,7 @@ Concatenate two files `input1.png` and `input2.png` to a file `output.png`:<br>
 Concatenate the files `input1.txt` and `input2.txt` to the file `output.txt`:<br>
 >cat input1.txt input2.txt > output.txt
 ***
-# 1.3. OCR
+# 1.3 OCR
 | <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>         | 
 | ------------- |
 | Copyright: [https://commons.wikimedia.org/wiki/File:TesseractLogo.png](https://commons.wikimedia.org/wiki/File:TesseractLogo.png)     | 
@@ -86,6 +89,27 @@ Language support:
 * [gImageReader](https://github.com/manisandro/gImageReader) is a simple frontent for `tesseract-ocr`.
 * It is a free software under the [GNU General Public License v3.0](https://github.com/manisandro/gImageReader/blob/master/COPYING).
 * It is available in the officially [Debian repositories](https://packages.debian.org/unstable/main/gimagereader).
-# 2. Compression
+# 1.4 Compression
 [Zip](https://unix.stackexchange.com/questions/57013/zip-all-files-in-directory#57014) a directory `mydir` into a file `myfile.zip`:<br>
 `zip -r myfiles.zip mydir`
+# 2. Android Debug Bridge (adb)
+## 2.1 Developer Mode
+Enable Developer Mode on Smartphone:<br>
+* Click seven times at `Settings -> About phone -> Build number`
+* A message shows up like: `You are now a developer` or `Developer mode has been enabled`
+* Enable USB Debugging on Smartphone: Choose `Settings ->  Developer Options -> USB debugging -> on`
+* To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
+## 2.2 Run
+On you Linux Laptop run the following commands.<br>
+* Launch adb server: `sudo adb start-server`.
+* List your smartphone: `sudo adb devices`.
+* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
+* Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
+* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
+* Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
+* Remount for write rights: `sudo adb remount`.
+* Restart in recovery mode: `sudo adb reboot recovery`
+* ADB Sideload
+  * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
+  * Laptop: `sudo adb sideload <filename>`
+***
