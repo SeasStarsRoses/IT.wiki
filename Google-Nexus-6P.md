@@ -39,10 +39,11 @@
     - [4.2.2 File Manager](#422-file-manager)
   - [4.3 Organizer](#43-Organizer)
     - [4.3.1 Book Reader](#431-book-reader)
-    - [4.3.2 Editor](#432-editor)
-    - [4.3.3 Simple Calendar](#433-simple-calendar)
-    - [4.3.4 Simpletask](#434-simpletask)
-    - [4.3.5 Text Edit](#435-text-edit)
+    - [4.3.2 Contacts](#432-contacts)
+    - [4.3.3 Editor](#433-editor)
+    - [4.3.4 Simple Calendar](#434-simple-calendar)
+    - [4.3.5 Simpletask](#435-simpletask)
+    - [4.3.6 Text Edit](#436-text-edit)
   - [4.4 Photo](#44-photo)
     - [4.4.1 Open Camera](#441-open-camera)
     - [4.4.2 Open Note Scanner](#442-open-note-scanner)
@@ -230,13 +231,15 @@ On your smartphone:<br>
 ## 4.3 Organizer
 ### 4.3.1 Book Reader
 [Book Reader](https://f-droid.org/en/packages/com.github.axet.bookreader/) can read PDF files.
-### 4.3.2 Editor
+### 4.3.2 Contacts
+[Contacts](https://f-droid.org/packages/com.simplemobiletools.contacts/ "Date: 30.04.2018) can show, edit, export and import contacts.
+### 4.3.3 Editor
 [Editor](https://f-droid.org/en/packages/org.billthefarmer.editor/) is a simple generic text editor.
-### 4.3.3 Simple Calendar
+### 4.3.4 Simple Calendar
 The [Calendar](https://f-droid.org/en/packages/com.simplemobiletools.calendar/) app by Tibor Kaputa can be used offline.
-## 4.3.4 Simpletask
+## 4.3.5 Simpletask
 [Simpletask](https://f-droid.org/en/packages/nl.mpcjanssen.simpletask/) is a Todo list manager working according to the Getting Things Dond (GDT) methodology.
-## 4.3.5 Text Edit
+## 4.3.6 Text Edit
 [Text Edit](https://f-droid.org/en/packages/org.paulmach.textedit/) edits simple text files. Unfortunately this app is not recommended for large files. Also it might not be maintained anymore in the future according to F-Droid.
 ## 4.4 Photo
 ### 4.4.1 Open Camera
