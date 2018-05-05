@@ -156,6 +156,7 @@ When there is a new update available, download and install it:
 * Download the newest file to your laptop from [Builds for FP2](https://download.lineageos.org/FP2 "Date: 29.04.2018").
 * Verify checksum: `sha256sum lineage-14.1-yyyymmdd-nightly-FP2-signed.zip`
 * Root the device again.
+* Troubleshoting: When the Fairphone can not download the newest Lineage file, then switch the Firewall off.
 ***
 # 6. Backup
 An easy way is to backup data to the SD-Card.
