@@ -60,7 +60,8 @@ Concatenate two files `input1.png` and `input2.png` to a file `output.png`:<br>
 `convert input1.png input1.png -append output.png`
 ### 1.2.3 PNG to PDF
 [Linuxquestions.org](https://www.linuxquestions.org/questions/linux-newbie-8/command-line-to-convert-png-to-pdf-4175519718/) describes how to convert one or more `png` files to `pdf`:<br>
-`convert input1.png input2.png output.pdf`
+`convert input1.png input2.png output.pdf`<br>
+The software `GIMP` (GNU Image Manipulation Program) can crop a `png` file and export the result as `pdf` by using the menu `File` :arrow_right: `Export As`.
 ### 1.2.4 TXT
 Concatenate the files `input1.txt` and `input2.txt` to the file `output.txt`:<br>
 >cat input1.txt input2.txt > output.txt
