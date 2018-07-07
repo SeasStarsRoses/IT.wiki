@@ -99,7 +99,7 @@ Enable Developer Mode on Smartphone:<br>
 On you Linux Laptop run the following commands.<br>
 * Launch adb server: `sudo adb start-server`.
 * List your smartphone: `sudo adb devices`.
-* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
+* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. This is only possible with Android without Google like LineageOS.
 * Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
 * Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
 * Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
@@ -195,6 +195,8 @@ On your smartphone:<br>
   * Switch off `Zip signature verification`
   * Choose to install the [Official TWRP app](https://twrp.me/app/) when asked. Please note that you might need to download and install the app yourself after rebooting into LineageOS.
   * Swipe to Flash the device
+* Install Google Apps
+If needed you can install the [Google Apps](https://wiki.lineageos.org/gapps.html). When you want this, you should do the installation immedeately before booting LineageOS the first time.
 * Root the device
   * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work. 
   * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the `arm64` package.
