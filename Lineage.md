@@ -40,17 +40,12 @@ For the installation you need to install adb and fastboot. You can check if adb 
 `adb --help`<br>
 `fastboot`
 ## Downloads
-### LineageOS Fairphone 2 Build
-Download [LineageOS Fairphone 2 Build](https://download.lineageos.org/FP2)<br>
-Verify signature: `sha256sum lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`
+### LineageOS Build
 ### TWRP
 Download [TWRP](https://dl.twrp.me/FP2/)
 ## Load the battery to 100 %
 ## Reboot
 ### Phone
-Turn the Fairphone 2 off, hold the volume-down button and then press the power
-button until the Fairphone logo appears. The device is now in fastboot mode,
-plug it to your computer.
 ### Bootloader
 `adb reboot bootloader`
 ## Make sure fastboot can see your device
