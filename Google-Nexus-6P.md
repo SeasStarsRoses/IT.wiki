@@ -3,14 +3,13 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Initiaton](#1-initiation)
   - [1.1 Disclaimer](#11-disclaimer)
-  - [1.2 About](#12-about)
-  - [1.3 Technical Specification](#13-technical-specification)
-    - [1.3.1 Wiki](#131-wiki)
-    - [1.3.2 Support](#132-support)
-    - [1.3.3 Tutorial](#133-tutorial) 
-    - [1.3.4 xda developers](#134-xda-developers)
-    - [1.3.5 Near Field Communication](#135-near-field-communication)
-  - [1.5 Delivery](#15-delivery)
+   - [1.2 Technical Specification](#12-technical-specification)
+    - [1.2.1 Wiki](#121-wiki)
+    - [1.2.2 Support](#122-support)
+    - [1.2.3 Tutorial](#123-tutorial) 
+    - [1.2.4 xda developers](#124-xda-developers)
+    - [1.2.5 Near Field Communication](#125-near-field-communication)
+  - [1.3 Delivery](#13-delivery)
 - [2. Android Debug Bridge (adb)](#2-android-debug-bridge-adb)
   - [2.1 Developer Mode](#21-developer-mode)
   - [2.2 Run](#22-run)
@@ -70,22 +69,19 @@
 ## 1.1 Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.<br>
 ***
-## 1.2 About
-Here you can find informations about the smartphone Google Nexus 6P from the manufacturer Huawei.
-***
-## 1.3 Technical Specification
+## 1.2 Technical Specification
 The [technical specifications](https://support.google.com/nexus/answer/6102470?hl=en&ref_topic=3415518) are from Google Support.
-### 1.3.1 Wiki
+### 1.2.1 Wiki
 The device is described in [Wikipedia](https://en.wikipedia.org/wiki/Nexus_6P).
-### 1.3.2 Support
+### 1.2.2 Support
 There is support from the manufacturer [Huawei](https://consumer.huawei.com/en/support/phones/nexus-6p/)
-### 1.3.3 Tutorial
+### 1.2.3 Tutorial
 Mr. Heisenberg wrote the following [tutorial ](https://forum.xda-developers.com/nexus-6p/general/guides-how-to-guides-beginners-t3206928).
-### 1.3.4 xda developers
+### 1.2.4 xda developers
 The device and its rooting is described at [xda developers](https://forum.xda-developers.com/nexus-6p/orig-development/rom-lineageos-15-0-nexus-6p-angler-t3716789/)
-### 1.3.5 Near Field Communication
+### 1.2.5 Near Field Communication
 [Does the Nexus 6P have Near Field Communication (NFC)?](https://www.mobilefun.co.uk/blog/2015/11/does-the-nexus-6p-have-nfc/). Yes! The transmitter used for NFC is in the big black bar on the back of the phone, allowing signals to easily escape the otherwise metallic construction of the phone.
-## 1.5 Delivery
+## 1.3 Delivery
 The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
 ***
 # 2. Android Debug Bridge (adb)
@@ -97,8 +93,8 @@ Enable Developer Mode on Smartphone:<br>
 * To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
 ## 2.2 Run
 On you Linux Laptop run the following commands.<br>
-* Launch adb server: `sudo adb start-server`.
-* List your smartphone: `sudo adb devices`.
+* Launch adb server: `sudo adb start-server`
+* List your smartphone: `sudo adb devices`
 * Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. This is only possible with Android without Google like LineageOS.
 * Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
 * Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
@@ -146,7 +142,6 @@ Make sure your phone is charged before you continue and charge it during the ins
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
 ## 3.3 TWRP
 ### 3.3.1 Install
-Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).<br>
 Download and install:<br>
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefix Klar` or `IceCatMobile` to your device.<br>
@@ -154,19 +149,20 @@ Download and install:<br>
 * Install the `apk` file
 * Run the app with the following option: `Run with root permissions`.
 * Select `TWRP Flash`.
-* Select `Huawei Nexus 6P -- angler`.
+* In `Select device` choose `Huawei Nexus 6P -- angler`.
 * Select and download the newest `twrp-x.y.z-0-angler.img`. `x`, `y` and `z` are the version numbers.
 ### 3.3.2 Boot in fastboot mode
 * Power down and boot your device in fastboot mode at [Android Explained](https://www.androidexplained.com/nexus-6p-fastboot-mode/).
 * On your Linux Laptop:<br>
-  * [Download](https://eu.dl.twrp.me/angler/) the newest `twrp-x.y.z-0-angler.img` file.
+  * [Download](https://eu.dl.twrp.me/angler/) the newest file `twrp-x.y.z-0-angler.img`
+  * Verify checksum with `md5sum twrp-x.y.z-0-angler.img`
   * Rename the downloaded twrp file: `cp twrp-x.y.z-0-angler.img twrp.img`
 ### 3.3.3 Boot in recovery mode
 On your smartphone:<br>
 * Switch smartphone off
-* Switch smartphone on again an press `Power and VolumeDown` buttons at the same time
-* Press `Volume down` to see the `Reboot bootloader` menu.
-* Press `Power` to select the `Reboot bootloader` menu.
+* Switch smartphone on again an press `Power and Volume Down` buttons at the same time
+* Press `Volume down` to choose the `Reboot bootloader` menu.
+* Press `Power` to launch the `Reboot bootloader` menu.
 * This is also described in [How to enter recovery mode](https://dottech.org/190030/how-to-enter-recovery-mode-on-google-nexus-6p-guide/)
 ### 3.3.4 Fastboot Device
 * Laptop
@@ -174,9 +170,9 @@ On your smartphone:<br>
   * Ask for flash permissions: `sudo fastboot flashing unlock`
 * On Smartphone when asked answer the question `Unlock bootloader` with `Yes` and press `Power`.
 ### 3.3.5 Flash Device
-* Laptop Install: `sudo fastboot flash recovery twrp.img`
+* Laptop install: `sudo fastboot flash recovery twrp.img`
 * Smartphone
-  * Launch Smartphone in Recovery mode.
+  * Launch Smartphone in Recovery mode using the `Volume Down` and then `Power` buttons.
   * When getting asked for Mount Passwort try `default_password` or `Cancel`.
 ### 3.3.6 Installing LineageOS
 * Do not encrypt your device, because encryption is not working properly.
