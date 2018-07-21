@@ -6,7 +6,7 @@
    - [1.2 Technical Specification](#12-technical-specification)
     - [1.2.1 Wiki](#121-wiki)
     - [1.2.2 Support](#122-support)
-    - [1.2.3 Tutorial](#123-tutorial) 
+    - [1.2.3 Tutorial](#123-tutorial)
     - [1.2.4 xda developers](#124-xda-developers)
     - [1.2.5 Near Field Communication](#125-near-field-communication)
   - [1.3 Delivery](#13-delivery)
@@ -82,7 +82,7 @@ The device and its rooting is described at [xda developers](https://forum.xda-de
 ### 1.2.5 Near Field Communication
 [Does the Nexus 6P have Near Field Communication (NFC)?](https://www.mobilefun.co.uk/blog/2015/11/does-the-nexus-6p-have-nfc/). Yes! The transmitter used for NFC is in the big black bar on the back of the phone, allowing signals to easily escape the otherwise metallic construction of the phone.
 ## 1.3 Delivery
-The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page. 
+The smartphone might be delivered with Chinese default language. Don't worry when you don't understand Chinese. You can change the language immediately by clicking at a link with a Chinese Symbol at the start page.
 ***
 # 2. Android Debug Bridge (adb)
 ## 2.1 Developer Mode
@@ -97,8 +97,8 @@ On you Linux Laptop run the following commands.<br>
 * List your smartphone: `sudo adb devices`
 * Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. This is only possible with Android without Google like LineageOS.
 * Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
-* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
-* Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
+* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download`
+* Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push lineage-15.1-xxx-nightly-angler-signed /storage/self/primary/Download` or `sudo adb push lineage-15.1-xxx-nightly-angler-signed.zip /sdcard/`
 * Remount for write rights: `sudo adb remount`.
 * [ADB Sideload](https://twrp.me/faq/ADBSideload.html "Date: 30.04.2018")
   * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
@@ -126,11 +126,11 @@ Verify the signature with the following Linux command and compare it with the `s
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
 ### 3.1.2 Root Access
 * Download [addonsu-15.1-arm64-signed.zip](https://download.lineageos.org/extras).
-* How can you know if your device is rooted? 
+* How can you know if your device is rooted?
     * Open a terminal client on the phone.
     * If you see a `#`, then the phone has root access and is in superuser mode.
     * If when opening the terminal you see a `$` then the phone is not in superuser mode, but that doesn't mean that it has not been rooted.
-    * Type `su`. If the device has been rooted, the next line will display a `#` signifying that you have root access and the device is ready for superuser commands. If it has not been rooted, then the terminal will not recognize the `su` command. 
+    * Type `su`. If the device has been rooted, the next line will display a `#` signifying that you have root access and the device is ready for superuser commands. If it has not been rooted, then the terminal will not recognize the `su` command.
     * See [Is my phone rooted?](http://www.mobile-spy.com/blog/is-my-phone-rooted/)  
 * When your device is rooted, the you can enable and disable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.
 ### 3.1.3 TWRP
@@ -194,7 +194,7 @@ On your smartphone:<br>
 * Install Google Apps
 If needed you can install the [Google Apps](https://wiki.lineageos.org/gapps.html). When you want this, you should do the installation immedeately before booting LineageOS the first time.
 * Root the device
-  * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work. 
+  * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work.
   * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the `arm64` package.
   * This [tutorial](https://www.theandroidsoul.com/how-to-flash-supersu-using-twrp-recovery-and-root-any-android-device/) might be helpful.
   * Enable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.
@@ -211,7 +211,7 @@ If needed you can install the [Google Apps](https://wiki.lineageos.org/gapps.htm
 `There's an issue happening to some people on custom oreo roms. The first boot after flashing rom your sim card might not be detected. It's easy to fix. Just go to lockscreen security settings and change it to 'none' and then reboot. Then you can change it back to whatever you want. This only happens one time when you first flash oreo.`
 ## 3.5 Updates
 * Check for updates them regularly in `Settings` :arrow_right: `System` :arrow_right: `About phone` :arrow_right: `LineageOS updates`.
-* When available 
+* When available
   * Make a back of your data
   * `Download` and `Install` (Your apps survive this usually :smiley:).
 * Root your device again
@@ -261,10 +261,10 @@ The [Open Note Scanner](https://f-droid.org/en/packages/com.todobom.opennotescan
 The Mozilla Firefox Klar browser protects your privacy.
 ## 4.6 Travel
 ### 4.6.1 OsmAnd+
-* [OsmAnd+](https://f-droid.org/en/packages/net.osmand.plus/) means OSM Automated Navigation Directions. 
+* [OsmAnd+](https://f-droid.org/en/packages/net.osmand.plus/) means OSM Automated Navigation Directions.
 * The app is using Open Streetmap maps.
 * According to f-droid, the app has the [antifeatures](https://f-droid.org/wiki/page/net.osmand.plus): NonFreeAdd, NonFreeAssets and NonFreeNet.
-* In `Settings` :arrow_forward: `Navigation Settings` 
+* In `Settings` :arrow_forward: `Navigation Settings`
   * You can choose between Car, Bycicle and Pedestrian.
   * Set `Turn Screen On` to a value like for example `30 seconds`, otherwise the screen will be always displayed and you might run out of power after a while.
 ### 4.6.2 QuickDic
@@ -285,11 +285,11 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
 * Liapp is a great Diabetes Health software that reads the FreeStyle Libre sensor.
 * The developer is the engineer [Marcel Klug](http://www.marcelklug.de/).
 * There are two major advantages in using Liapp:
-  * Liapp calculates the [current](http://www.marcelklug.de/2016/02/21/liapp-source-code/) Value. 
+  * Liapp calculates the [current](http://www.marcelklug.de/2016/02/21/liapp-source-code/) Value.
   * Information Security: Your data are on your smartphone and not in the cloud.
 * [Liapp](https://play.google.com/store/apps/details?id=de.cm.liapp) is from the Google App Store. You can use the Software Racoon to download the App to your PC and then transfer it to your computer using the Adroid Device Bridge (ADB).
 * License
-  * Liapp is released under [Apache License Version 2.0](https://github.com/CMKlug/Liapp/blob/master/LICENSE). 
+  * Liapp is released under [Apache License Version 2.0](https://github.com/CMKlug/Liapp/blob/master/LICENSE).
   * According to the [Readme](https://github.com/CMKlug/Liapp/blob/master/README.md):<br>
     `This are not the entire code! The function to calculate the "current" Value and the interpretation of the Tag-data are missing because you have to know what you're doing and think about it by yourself if you want to use this code for your own project.`    
 * According to Liapp on Google App store reviews: [Works perfectly on my Nexus 6P](https://play.google.com/store/apps/details?id=de.cm.liapp&showAllReviews=true).
@@ -298,7 +298,7 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
   * Google Nexus P6
     * `Settings`
       * Set `Apps & notifications` :arrow_right: `Liapp` :arrow_right: `Permission` :arrow_right: `storage`.
-      * `Security & Privacy` :arrow_right: `Privacy Guard` 
+      * `Security & Privacy` :arrow_right: `Privacy Guard`
         * Switch off the option `Enabled by default` to make sure that the  from Lineage does not block the Liapp app.
         * Make sure that in the line with the `Liapp` app the `Privacy Guard` Icon is switched off, which means grey.
       * Enable Near Field Communication (NFC) in `Connected devices` :arrow_right: `NFC`.
@@ -314,13 +314,13 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
 # 6. Backup
 ## 6.1 Prepare
 For example copy everything to the folder `System/Internal/Backup`.
-* Calendar: 
+* Calendar:
   * Choose `Settings` :arrow_right: `Export events to an .ics file`.
   * Select the option `Export past events too`
   * Choose all options shown in `Include event types`.
 * Contacts: Choose `Settings` :arrow_right: `Export contacts to a .vcf file`.
 * Open Camera: The pictures are stored at `Internal/DCIM/OpenCamera`.
-* Simpletask: 
+* Simpletask:
   * Choose `Share` :arrow_right: `Editor` when you have `Text Editor` installed.
   * Open a Terminal as Root and use the command `cp -R /data/data/nl.mpcjanssen.simpletask /storage/self/primary/Backup/GTD`.
 * Text Editor: Save you texts, e.g. todo.txt.
