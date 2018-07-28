@@ -3,7 +3,10 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. KISS](#1-kiss)
 - [2. DRY](#1-dry)
-- [3. Functions](#2-functions)
+- [3. Readability](#2-readability)
+  - [3.1 Parameters](#31-parameters)
+  - [3.2 Conditions](#32-conditions)
+- [4. Lines of code](#4-lines-of-code)  
 ***
 # 1. KISS
 * **KISS** means `Keep it small and simple`
@@ -15,8 +18,10 @@
   * `Write everyting twice`
   * `We enjoy typing`
   * `Waste everyone's time`
-# 3. Functions
-* What could be the problem with the following code?<br>
+***
+# 3. Readability
+## 3.1 Parameters
+* What's the problem with the following code?<br>
 ```java
   Rook rook = new Rook(true);
 ```
@@ -26,4 +31,33 @@
 enum COLOR { BLACK, WHITE }
 Rook rook = new Rook(COLOR.WHITE}
 ```
-
+## 3.2 Conditions
+Question: What is the output of the following java code?
+```java
+   int i = 0; int j = 1;
+   if (i == 1)
+      if (j==1)
+         System.out.println("j == 1");
+   else
+      System.out.println("i != 1");
+```
+Answer: Nothing.<br>
+Reason: The `else` belongs to the inner `if`.<br>
+Solution: Always write parentheses in `if` statements. Format your code correctly
+```java
+   int i = 0; int j = 1;
+   if (i == 1) {
+      if (j==1) {
+         System.out.println("j == 1");
+      }
+      else
+      {
+         System.out.println("i != 1");
+      }
+   }
+```   
+***
+# 4. Lines of code
+* Hypotheses: Mimimize your lines of code. Except you get payed for it. Less code are less errors.
+* Question: How would you write code to validate an E-Mail address?
+* Answer: Write minimal code.
