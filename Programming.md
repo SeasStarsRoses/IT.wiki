@@ -60,4 +60,5 @@ Solution: Always write parentheses in `if` statements. Format your code correctl
 # 4. Lines of code
 * Hypotheses: Mimimize your lines of code. Except you get payed for it. Less code are less errors.
 * Question: How would you write code to validate an E-Mail address?
-* Answer: Write minimal code.
+* Answer: Use a regular expression.
+* [Example](https://www.regular-expressions.info/index.html): '\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b'
