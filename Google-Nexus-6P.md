@@ -135,7 +135,7 @@ Verify the signature with the following Linux command and compare it with the `s
 * When your device is rooted, the you can enable and disable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.
 ### 3.1.3 TWRP
 Download:<br>
-* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefix Klar` or `IceCatMobile` to your device.<br>
+* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefox Klar` or `IceCatMobile` to your device.<br>
 * Note that `xx` is the version number.<br>
 ## 3.2 Installation
 Make sure your phone is charged before you continue and charge it during the installation process.
@@ -144,7 +144,7 @@ Please follow the installation [instructions](https://wiki.lineageos.org/devices
 ### 3.3.1 Install
 Download and install:<br>
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
-* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefix Klar` or `IceCatMobile` to your device.<br>
+* Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefox Klar` or `IceCatMobile` to your device.<br>
 * Note that `xx` is the version number.<br>
 * Install the `apk` file
 * Run the app with the following option: `Run with root permissions`.
@@ -172,6 +172,7 @@ On your smartphone:<br>
 ### 3.3.5 Flash Device
 * Laptop install: `sudo fastboot flash recovery twrp.img`
 * Smartphone
+  * In the TWRP menu there is also an installation option for images. As partition choose `Recovery`.
   * Launch Smartphone in Recovery mode using the `Volume Down` and then `Power` buttons.
   * When getting asked for Mount Passwort try `default_password` or `Cancel`.
 ### 3.3.6 Installing LineageOS
