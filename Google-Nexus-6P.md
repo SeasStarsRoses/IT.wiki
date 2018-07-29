@@ -170,7 +170,11 @@ On your smartphone:<br>
   * Ask for flash permissions: `sudo fastboot flashing unlock`
 * On Smartphone when asked answer the question `Unlock bootloader` with `Yes` and press `Power`.
 ### 3.3.5 Flash Device
-* Laptop install: `sudo fastboot flash recovery twrp.img`
+* Laptop install [TWRP for Huawei Nexus 6P](https://twrp.me/huawei/huaweinexus6p.html):
+  * `sudo adb reboot bootloader`
+  * `sudo fastboot flash recovery twrp.img`
+  * `sudo fastboot reboot`
+  * Note many devices will replace your custom recovery automatically during first boot. To prevent this, use Google to find the proper key combo to enter recovery. After typing fastboot reboot, hold the key combo and boot to TWRP. Once TWRP is booted, TWRP will patch the stock ROM to prevent the stock ROM from replacing TWRP. If you don't follow this step, you will have to repeat the install.
 * Smartphone
   * In the TWRP menu there is also an installation option for images. As partition choose `Recovery`.
   * Launch Smartphone in Recovery mode using the `Volume Down` and then `Power` buttons.
@@ -221,7 +225,9 @@ If needed you can install the [Google Apps](https://wiki.lineageos.org/gapps.htm
 * Laptop
   * Download the newest angler for Nexus 6p [factory image](https://developers.google.com/android/images#angler "Date: 30.04.18").
   * Verify checksum using the command `sha256sum <filename>`
-  * Install the file to yous smartphone using `adb sideload`.
+  * Install the file to yous smartphone using for example`adb sideload angler-ota-mhc19q-b9ac826b.zip`.
+  * Reboot your system
+  * Update to the newest Android OS version
 ***
 # 4. F-Droid
 * Install the free online app store [F-Droid](f-droid.org).
