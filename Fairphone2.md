@@ -116,13 +116,15 @@ Enable Developer Mode on Smartphone:<br>
 * To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
 ## 4.2 Run
 On you Linux Laptop run the following commands.<br>
-* Launch adb server: `sudo adb start-server`.
-* List your smartphone: `sudo adb devices`.
+* Launch adb server: `sudo adb start-server`
+* List your smartphone: `sudo adb devices`
 * Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
 * Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
 * Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
-* Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
-* Remount for write rights: `sudo adb remount`.
+* Copy a file from Laptop to Smartphone `Download directory`: 
+  * `sudo adb push <filename> /storage/self/primary/Download`or <br>
+  * `sudo adb push <filename> /sdcard/`
+* Remount for write rights: `sudo adb remount`
 * Restart in recovery mode: `sudo adb reboot recovery`
 * [ADB Sideload](https://twrp.me/faq/ADBSideload.html "Date: 30.04.2018")
   * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
