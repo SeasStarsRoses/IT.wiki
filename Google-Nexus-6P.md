@@ -16,8 +16,9 @@
 - [3. Lineage](#3-lineage)
   - [3.1 Downloads](#31-downloads)
     - [3.1.1 Lineage](#311-lineage)
-    - [3.1.2 Root Access](#312-root-access)
-    - [3.1.3 TWRP](#313-twrp)
+    - [3.1.2 OpenGApps](#312-opengapps)    
+    - [3.1.3 Root Access](#313-root-access)
+    - [3.1.4 TWRP](#314-twrp)
   - [3.2 Installation](#32-installation)
   - [3.3 TWRP](#33-twrp)
     - [3.3.1 Install](#331-install)
@@ -124,7 +125,14 @@ License: https://commons.wikimedia.org/wiki/Commons:Licensing<br>
 * Verify the checksum as soon as possible. For example copy the downloaded file from your smartphone to your Linux Laptop an run the command `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`. Compare the result with the one shown on the web site at the `sha256` link.
 Verify the signature with the following Linux command and compare it with the `sha256` signature on the download page:<br>
 `sha256sum lineage-15.1-yyyymmdd-nightly-angler-signed.zip`
-### 3.1.2 Root Access
+### 3.1.2 OpenGApps
+Download and verify checksum of [OpenGApps](https://wiki.lineageos.org/gapps.html):
+* MindTheGApps
+* OpenGApps
+  * `Platform: ARM64`
+  * `Android: 8.1`
+  * `Variant: aroma`
+### 3.1.3 Root Access
 * Download [addonsu-15.1-arm64-signed.zip](https://download.lineageos.org/extras).
 * How can you know if your device is rooted?
     * Open a terminal client on the phone.
@@ -133,7 +141,7 @@ Verify the signature with the following Linux command and compare it with the `s
     * Type `su`. If the device has been rooted, the next line will display a `#` signifying that you have root access and the device is ready for superuser commands. If it has not been rooted, then the terminal will not recognize the `su` command.
     * See [Is my phone rooted?](http://www.mobile-spy.com/blog/is-my-phone-rooted/)  
 * When your device is rooted, the you can enable and disable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.
-### 3.1.3 TWRP
+### 3.1.4 TWRP
 Download:<br>
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefox Klar` or `IceCatMobile` to your device.<br>
 * Note that `xx` is the version number.<br>
