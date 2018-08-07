@@ -146,7 +146,8 @@ Download:<br>
 * Download the newest file `me.twrp.twrpapp-XX.apk` from [twrpapp](https://dl.twrp.me/twrpapp/) with a browser like `Firefox Klar` or `IceCatMobile` to your device.<br>
 * Note that `xx` is the version number.<br>
 ## 3.2 Installation
-Make sure your phone is charged before you continue and charge it during the installation process.
+* When Android with Google is actually installed on your smartphone, then install all updates before installing Lineage. Otherwise Lineage might not boot.
+* Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
 ## 3.3 TWRP
 ### 3.3.1 Install
@@ -198,19 +199,21 @@ On your smartphone:<br>
   * Select `Cache`, `System` and `Data` partitions to be wiped and then `Swipe` to Wipe.
   * Press `Back` button and then `Back` arrow to get back to the `Team Win Recovery Project` main menu. Do not restart.
 * Install
+  * Regard the follwing Hints, otherwise LineageOS might not boot but Google instead:
+    * Install everything together: LineageOS, Superuser and OpenGApps (if needed).
+    * Boot into TWRP recovery mode before booting the System (Lineage). This way TWRP can automatically make sure that Android LineageOS boots instead Android Google.
   * Choose `Install`
   * Navigate to `/sdcard/Download' folder
   * Select the `lineage-15.1-yyyymmdd-nightly-angler-signed.zip` package where `yyyymmdd` is the date format.
   * Switch off `Zip signature verification`
   * Choose to install the [Official TWRP app](https://twrp.me/app/) when asked. Please note that you might need to download and install the app yourself after rebooting into LineageOS.
-  * Swipe to Flash the device
-* Install Google Apps
-If needed you can install the [Google Apps](https://wiki.lineageos.org/gapps.html). When you want this, you should do the installation immedeately before booting LineageOS the first time.
-* Root the device
-  * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work.
-  * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the `arm64` package.
-  * This [tutorial](https://www.theandroidsoul.com/how-to-flash-supersu-using-twrp-recovery-and-root-any-android-device/) might be helpful.
-  * Enable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.
+  * Install Google Apps
+  If needed you can install the [Google Apps](https://wiki.lineageos.org/gapps.html). When you want this, you should do the installation immedeately before booting LineageOS the first time.
+  * Root the device
+    * [Root](https://en.wikipedia.org/wiki/Rooting_(Android)) the device to get full admin right on the Operation System. This is necessary, e.g. otherwise the Firewall AFWall+ will not work.
+    * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the `arm64` package.
+    * This [tutorial](https://www.theandroidsoul.com/how-to-flash-supersu-using-twrp-recovery-and-root-any-android-device/) might be helpful.
+    * Enable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.  * Swipe to Flash the device
 ### 3.3.7 Please lock the bootloader message
 * When the following message comes, you can ignore it and wait for Lineage:<br>
   `Your device software can't be checked for corruption. Please lock the bootloader.`<br>
@@ -292,7 +295,8 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
 ### 4.7.2 Simple Draw
 [Simple Draw](https://f-droid.org/en/packages/com.simplemobiletools.draw/) from Tibor Kaputa lets you paint on the screen.
 ### 4.7.3 Termux
-[Termux](https://f-droid.org/en/packages/com.termux/) is a Linux Terminal emulator with command shell under [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
+* [Termux](https://f-droid.org/en/packages/com.termux/) is a Linux Terminal emulator with command shell under [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
+* Choose the `su` command. When the super user prompt `#` is shown instead of `$`, then your smartphone is rooted.
 # 5.2 Google App Store
 ## 5.1 Racoon
 [Racoon](https://raccoon.onyxbits.de/releases) is the APK Downloader.
@@ -302,7 +306,7 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
 * There are two major advantages in using Liapp:
   * Liapp calculates the [current](http://www.marcelklug.de/2016/02/21/liapp-source-code/) Value.
   * Information Security: Your data are on your smartphone and not in the cloud.
-* [Liapp](https://play.google.com/store/apps/details?id=de.cm.liapp) is from the Google App Store. You can use the Software Racoon to download the App to your PC and then transfer it to your computer using the Adroid Device Bridge (ADB).
+* Choose the `su` command. When the prompt is `#` instead `$`, then your smartphone is rooted. [Liapp](https://play.google.com/store/apps/details?id=de.cm.liapp) is from the Google App Store. You can use the Software Racoon to download the App to your PC and then transfer it to your computer using the Adroid Device Bridge (ADB).
 * License
   * Liapp is released under [Apache License Version 2.0](https://github.com/CMKlug/Liapp/blob/master/LICENSE).
   * According to the [Readme](https://github.com/CMKlug/Liapp/blob/master/README.md):<br>
