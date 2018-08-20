@@ -85,11 +85,11 @@ The [Open Note Scanner](https://f-droid.org/en/packages/com.todobom.opennotescan
 The Mozilla Firefox Klar browser protects your privacy.
 ## 2.6 Travel
 ### 2.6.1 OsmAnd+
-* [OsmAnd+](https://f-droid.org/en/packages/net.osmand.plus/) means OSM Automated Navigation Directions. 
+* [OsmAnd+](https://f-droid.org/en/packages/net.osmand.plus/) means OSM Automated Navigation Directions.
 * The app is using Open Streetmap maps.
 * According to f-droid, the app has the [antifeatures](https://f-droid.org/wiki/page/net.osmand.plus): NonFreeAdd, NonFreeAssets and NonFreeNet.
 * Download Maps with Street Informations and Wikipedia.
-* In `Settings` :arrow_forward: `Navigation Settings` 
+* In `Settings` :arrow_forward: `Navigation Settings`
   * You can choose between Car, Bycicle and Pedestrian.
   * Set `Turn Screen On` to a value like for example `30 seconds`, otherwise the screen will be always displayed and you might run out of power after a while.
 ### 2.6.2 QuickDic
@@ -118,10 +118,10 @@ Enable Developer Mode on Smartphone:<br>
 On you Linux Laptop run the following commands.<br>
 * Launch adb server: `sudo adb start-server`
 * List your smartphone: `sudo adb devices`
-* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
+* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again.
 * Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
-* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
-* Copy a file from Laptop to Smartphone `Download directory`: 
+* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download`
+* Copy a file from Laptop to Smartphone `Download directory`:
   * `sudo adb push <filename> /storage/self/primary/Download`or <br>
   * `sudo adb push <filename> /sdcard/`
 * Remount for write rights: `sudo adb remount`
@@ -147,13 +147,14 @@ When there is a new update available, download and install it:
   * Switch it on again by holding the `Power` and `Volume Down` buttons at the same time.
   * Release the buttons as soon as you see the Fairphone logo.
   * In case this is not working use the following workound: Download and install from `Settings -> About Phone -> LineageOS updates`, this launches TWRP for you.
-* Team Win Recovery Project 
+* Team Win Recovery Project (TWRP)
+  * Wipe when necessary as described in FAQ: [What should I wipe in TWRP](https://twrp.me/faq/whattowipe.html)
   * Make sure the device is loaded 100% and plugged in to a power source.
   * Click `Install`.
   * Select the file `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip`, for example from `/sdcard/Download/` or `/data/lineageos_updates`.
   * Switch the signature verification option off.
   * Swipe to confirm flash
-* Root the device as described in [root the Fairphone](https://wiki.lineageos.org/devices/FP2/install "Date: 30.04.2018"). Use the [su (arm) package 14.1](https://download.lineageos.org/extras "Date: 30.04.2018").
+* Root the device as described in [root the Fairphone](https://wiki.lineageos.org/devices/FP2/install "Date: 30.04.2018"). Use the [su (arm) package 15.1](https://download.lineageos.org/extras "Date: 30.04.2018").
 ## 5.3 Update
 * Download the newest file to your laptop from [Builds for FP2](https://download.lineageos.org/FP2 "Date: 29.04.2018").
 * Verify checksum: `sha256sum lineage-14.1-yyyymmdd-nightly-FP2-signed.zip`
