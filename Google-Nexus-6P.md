@@ -232,7 +232,7 @@ On your smartphone:<br>
   * `Download` and `Install` (Your apps survive this usually :smiley:).
 * Root your device again
 ## 3.6 Restoring factory settings
-* Smartphone: Boot in recocery mode and in TWRP launch ADB sideload and choose the available swipe options for memory and cache.
+* Smartphone: Boot in recovery mode and in TWRP launch ADB sideload and choose the available swipe options for memory and cache.
 * Laptop
   * Download the newest angler for Nexus 6p [factory image](https://developers.google.com/android/images#angler "Date: 30.04.18").
   * Verify checksum using the command `sha256sum <filename>`

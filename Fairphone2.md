@@ -33,16 +33,18 @@ TABLE OF CONTENTS<br>
 - [4. Android Debug Bridge (adb)](#4-android-debug-bridge-adb)
   - [4.1 Developer Mode](#41-developer-mode)
   - [4.2 Run](#42-run)
-- [5. Lineage](#5-lineage)
-  - [5.1 Download](#51-download)
-  - [5.2 Install](#52-install)
-  - [5.3 Update](#53-update)
-- [6. Backup](#6-backup)
-  - [6.1 Calendar](#61-calendar)
-  - [6.2 Camera](#62-camera)
-  - [6.3 Contacts](#63-contacts)
-  - [6.4 Open Camera](#64-open-camera)
-  - [6.5 Simple Task Cloudless](#65-simple-task-cloudless)
+- [5. TeamWin Recovery Project (TWRP)](#5-twrp)
+- [6. Lineage](#6-lineage)
+  - [6.1 Download](#61-download)
+  - [6.2 Install](#62-install)
+  - [6.3 Update](#63-update)
+- [7. Backup](#7-backup)
+  - [7.1 Calendar](#71-calendar)
+  - [7.2 Camera](#72-camera)
+  - [7.3 Contacts](#73-contacts)
+  - [7.4 Open Camera](#74-open-camera)
+  - [7.5 Simple Task Cloudless](#75-simple-task-cloudless)
+- [8. Factory reset](#7-factory-reset)  
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.
@@ -130,18 +132,23 @@ On you Linux Laptop run the following commands.<br>
   * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
   * Laptop: `sudo adb sideload <filename>`
 ***
-# 5. Lineage
+# 5. TeamWin Recovery Project (TWRP)
+Download for Fairphone 2:
+* [Image](https://twrp.me/Devices/Fairphone/)
+* [App](https://twrp.me/fairphone/fairphone2.html)
+***
+# 6. Lineage
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
 Source: [Wikimedia](https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg)<br>
 Non-copyright restrictions: https://commons.wikimedia.org/wiki/Commons:Non-copyright_restrictions<br>
 ***
-## 5.1 Download
+## 6.1 Download
 Check for updates on a regularly basis using `Settings -> About Phone -> LineageOS updates`.<br>
 When there is a new update available, download and install it:
 * Not every browser on you smartphone can download files. You can try for example `Firefox Klar` or `IceCatMobile`<br>
 * Download `lineage-14.1-xxxxxxxx-nightly-FP2-signed.zip` from [LineageOS Downloads]
 (https://download.lineageos.org/FP2) and store it on your device, e.g. into the `Download` folder of your `Internal Storage`.
-## 5.2 Install
+## 6.2 Install
 * Reboot in Recovery Mode
   * Switch the Fairphone Off
   * Switch it on again by holding the `Power` and `Volume Down` buttons at the same time.
@@ -155,23 +162,27 @@ When there is a new update available, download and install it:
   * Switch the signature verification option off.
   * Swipe to confirm flash
 * Root the device as described in [root the Fairphone](https://wiki.lineageos.org/devices/FP2/install "Date: 30.04.2018"). Use the [su (arm) package 15.1](https://download.lineageos.org/extras "Date: 30.04.2018").
-## 5.3 Update
+## 6.3 Update
 * Download the newest file to your laptop from [Builds for FP2](https://download.lineageos.org/FP2 "Date: 29.04.2018").
 * Verify checksum: `sha256sum lineage-14.1-yyyymmdd-nightly-FP2-signed.zip`
 * Root the device again.
 * Troubleshoting: When the Fairphone can not download the newest Lineage file, then switch the Firewall off.
 ***
-# 6. Backup
+# 7. Backup
 An easy way is to backup data to the SD-Card.
-## 6.1 Calendar
+## 7.1 Calendar
 In the `Simple Calendar` app choose `Settings` :arrow_right: `Export events to a .ics file`. Export to the `Internal` storage root folder where you should have write rights. Then copy the file to your SD card.
-## 6.2 Camera
+## 7.2 Camera
 Copy pictures from `FP2` :arrow_right: `DCIM` :arrow_right: `Camera` to SD-Card.
-## 6.3 Contacts
+## 7.3 Contacts
 In the `Simple Contacts` app choose `Settings` :arrow_right: `Export contacts to a .vcf file`. Export to the `Internal` storage root folder where you should have write rights. Then copy the file to your SD card.
-## 6.4 Open Camera
+## 7.4 Open Camera
 Copy pictures from `FP2` :arrow_right: `DCIM` :arrow_right: `OpenCamera` to SD-Card.
-## 6.5 Simple Task Cloudless
+## 7.5 Simple Task Cloudless
 With the `Storage & USB tool` in `Settings` copy
 * From: `Internal Storage` :arrow_right: `Explore` :arrow_right: `data` :arrow_right: `nt.mpcjannsen.simpletask` :arrow_right: `todo.txt` and `done.txt`.
 * To: SD-Card.
+***
+# 8. Factory reset
+See the Fairphone support page:<br>
+[How to return to Factory settings on my Fairphone 2](https://support.fairphone.com/hc/en-us/articles/115001610926-How-to-return-to-Factory-settings-on-my-Fairphone-2)
