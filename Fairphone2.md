@@ -33,7 +33,7 @@ TABLE OF CONTENTS<br>
 - [4. Android Debug Bridge (adb)](#4-android-debug-bridge-adb)
   - [4.1 Developer Mode](#41-developer-mode)
   - [4.2 Run](#42-run)
-- [5. TeamWin Recovery Project (TWRP)](#5-twrp)
+- [5. TeamWin Recovery Project (TWRP)](#5-teamwin-recovery-project-TWRP)
 - [6. Lineage](#6-lineage)
   - [6.1 Download](#61-download)
   - [6.2 Install](#62-install)

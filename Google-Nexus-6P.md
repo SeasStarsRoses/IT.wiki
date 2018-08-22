@@ -20,7 +20,7 @@
     - [3.1.3 Root Access](#313-root-access)
     - [3.1.4 TWRP](#314-twrp)
   - [3.2 Installation](#32-installation)
-  - [3.3 TWRP](#33-twrp)
+  - [3.3 TeamWin Recovery Project (TWRP)](#33-TeamWin-Recovery-Project-TWRP)
     - [3.3.1 Install](#331-install)
     - [3.3.2 Boot in fastboot mode](#332-boot-in-fastboot-mode)
     - [3.3.3 Boot in recovery mode](#333-boot-in-recovery-mode)
@@ -149,7 +149,7 @@ Download:<br>
 * When Android with Google is actually installed on your smartphone, then install all updates before installing Lineage. Otherwise Lineage might not boot.
 * Make sure your phone is charged before you continue and charge it during the installation process.
 Please follow the installation [instructions](https://wiki.lineageos.org/devices/angler/install).
-## 3.3 TWRP
+## 3.3 TeamWin Recovery Project (TWRP)
 ### 3.3.1 Install
 Download and install:<br>
 * Setup instuctions can be found at [twrp.me](https://twrp.me/huawei/huaweinexus6p.html).
@@ -191,7 +191,7 @@ On your smartphone:<br>
 ### 3.3.6 Installing LineageOS
 * Do not encrypt your device, because encryption is not working properly.
 * Select the `Backup` button to create a backup.
-  * Select `Cache`, `System` and `Data` partitions to be wiped. It would be nice to back up everything, but you probaby do not have the disk space.
+  * Select `Cache`, `System` and `Data` partitions to be wiped. It would be nice to back up everything, but you might not have the disk space.
   * Choose Swipe to Backup Choose Back to come back to main menu
   * Press `Back` arrow to get back to the `Team Win Recovery Project` main menu. Do not restart.
 * Wipe
@@ -226,10 +226,11 @@ On your smartphone:<br>
   * A solution is given at the documentation [LineageOS 15.1 for Nexus 6P (angler)](https://forum.xda-developers.com/nexus-6p/orig-development/rom-lineageos-15-0-nexus-6p-angler-t3716789/):<br>
 `There's an issue happening to some people on custom oreo roms. The first boot after flashing rom your sim card might not be detected. It's easy to fix. Just go to lockscreen security settings and change it to 'none' and then reboot. Then you can change it back to whatever you want. This only happens one time when you first flash oreo.`
 ## 3.5 Updates
-* Check for updates them regularly in `Settings` :arrow_right: `System` :arrow_right: `About phone` :arrow_right: `LineageOS updates`.
+* Check for updates them regularly in `Settings` :arrow_right: `System` :arrow_right: `About phone` :arrow_right: `LineageOS updates`
 * When available
   * Make a back of your data
-  * `Download` and `Install` (Your apps survive this usually :smiley:).
+  * `Download` and `Install` (Your apps survive this usually :smiley:)
+  * The download will store the lineageOS file at `/data/lineageos_udates`
 * Root your device again
 ## 3.6 Restoring factory settings
 * Smartphone: Boot in recovery mode and in TWRP launch ADB sideload and choose the available swipe options for memory and cache.
