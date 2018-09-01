@@ -26,8 +26,9 @@
     - [3.3.3 Boot in recovery mode](#333-boot-in-recovery-mode)
     - [3.3.4 Fastboot device](#334-fastboot-device)
     - [3.3.5 Flash Device](#335-flash-device)
-    - [3.3.6 Installing LineageOS](#336-installing-lineageos)
-    - [3.3.7 Please lock the bootloader message](#337-please-lock-the-bootloader-message)
+    - [3.3.6 Wipe](#336-wipe)
+    - [3.3.7 Installing LineageOS](#337-installing-lineageos)
+    - [3.3.8 Please lock the bootloader message](#338-please-lock-the-bootloader-message)
   - [3.4 SIM Card](#34-sim-card)
   - [3.5 Updates](#35-updates)
   - [3.6 Restoring factory settings](#36-reset-to-factory-settings)
@@ -188,7 +189,13 @@ On your smartphone:<br>
   * In the TWRP menu there is also an installation option for images. As partition choose `Recovery`.
   * Launch Smartphone in Recovery mode using the `Volume Down` and then `Power` buttons.
   * When getting asked for Mount Passwort try `default_password` or `Cancel`.
-### 3.3.6 Installing LineageOS
+
+### 3.3.6 Wipe      
+The TWRP `Wipe` option lets you for example delete data.
+* The TWRP FAQs answer the question [What should I wipe in TWRP?](https://twrp.me/faq/whattowipe.html)
+* Wikipedia explains what <a href="https://en.wikipedia.org/wiki/Dalvik_(software)">Dalvik</a> is
+
+### 3.3.7 Installing LineageOS
 * Do not encrypt your device, because encryption is not working properly.
 * Select the `Backup` button to create a backup.
   * Select `Cache`, `System` and `Data` partitions to be wiped. It would be nice to back up everything, but you might not have the disk space.
@@ -214,7 +221,7 @@ On your smartphone:<br>
     * Root the device by installing the [LineageOS su add-on](https://download.lineageos.org/extras). Use the `arm64` package.
     * This [tutorial](https://www.theandroidsoul.com/how-to-flash-supersu-using-twrp-recovery-and-root-any-android-device/) might be helpful.
     * Enable root access in `Settings` :arrow_right: `System` :arrow_right: `Developer Options` :arrow_right: `Root Access`.  * Swipe to Flash the device
-### 3.3.7 Please lock the bootloader message
+### 3.3.8 Please lock the bootloader message
 * When the following message comes, you can ignore it and wait for Lineage:<br>
   `Your device software can't be checked for corruption. Please lock the bootloader.`<br>
   `Visit the link on another device:`<br>

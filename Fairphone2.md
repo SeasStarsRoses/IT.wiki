@@ -34,6 +34,9 @@ TABLE OF CONTENTS<br>
   - [4.1 Developer Mode](#41-developer-mode)
   - [4.2 Run](#42-run)
 - [5. TeamWin Recovery Project (TWRP)](#5-teamwin-recovery-project-TWRP)
+  - [5.1 Download](#51-download)
+  - [5.2 Wipe](#52-wipe)
+  - [5.3 Install](#53-install)
 - [6. Lineage](#6-lineage)
   - [6.1 Download](#61-download)
   - [6.2 Install](#62-install)
@@ -133,9 +136,26 @@ On you Linux Laptop run the following commands.<br>
   * Laptop: `sudo adb sideload <filename>`
 ***
 # 5. TeamWin Recovery Project (TWRP)
+## 5.1 Download
 Download for Fairphone 2:
 * [Image](https://twrp.me/Devices/Fairphone/)
 * [App](https://twrp.me/fairphone/fairphone2.html)
+
+## 5.2 Wipe
+The TWRP `Wipe` option lets you for example delete old data, before you update LingeagOS.
+* The TWRP FAQs answer the question [What should I wipe in TWRP?](https://twrp.me/faq/whattowipe.html)
+* Wikipedia explains what <a href="https://en.wikipedia.org/wiki/Dalvik_(software)">Dalvik</a> is
+
+## 5.3 Install
+Download and install according to [LineageOS wiki](https://wiki.lineageos.org/devices/FP2/install)
+* Rename twrp-x.x.x-x-FP2.img
+* Flash image:
+```
+adb reboot bootloader
+fastboot devices
+fastboot flash recovery twrp.img
+```
+
 ***
 # 6. Lineage
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
