@@ -143,7 +143,7 @@ Download for Fairphone 2:
 * [App](https://twrp.me/fairphone/fairphone2.html)
 
 ## 5.2 Wipe
-The TWRP `Wipe` option lets you for example delete old data, before you update LingeagOS.
+The TWRP `Wipe` option lets you for example delete old data, before you update LineageOS.
 * The TWRP FAQs answer the question [What should I wipe in TWRP?](https://twrp.me/faq/whattowipe.html)
 * Wikipedia explains what <a href="https://en.wikipedia.org/wiki/Dalvik_(software)">Dalvik</a> is
 
@@ -175,6 +175,9 @@ When there is a new update available, download and install it:
   * Switch it on again by holding the `Power` and `Volume Down` buttons at the same time.
   * Release the buttons as soon as you see the Fairphone logo.
   * In case this is not working use the following workound: Download and install from `Settings -> About Phone -> LineageOS updates`, this launches TWRP for you.
+* Reboot in other mode
+  * Switch the Fairphone Off
+  * Switch it on again by holding the `Power` and `Volume Up` buttons at the same time.
 * Team Win Recovery Project (TWRP)
   * Wipe when necessary as described in FAQ: [What should I wipe in TWRP](https://twrp.me/faq/whattowipe.html)
   * Make sure the device is loaded 100% and plugged in to a power source.
