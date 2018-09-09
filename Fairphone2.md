@@ -29,7 +29,7 @@ TABLE OF CONTENTS<br>
     - [2.7.1 QR Scanner+](#271-qr-scanner)
     - [2.7.2 Simple Draw](#272-simple-draw)
     - [2.7.3 Termux](#273-termux)
-- [3. Unknown Sources](#3-unknown-sources)
+- [3. Settings Unknown Sources](#3-settings-unknown-sources)
 - [4. Android Debug Bridge (adb)](#4-android-debug-bridge-adb)
   - [4.1 Developer Mode](#41-developer-mode)
   - [4.2 Run](#42-run)
@@ -47,7 +47,8 @@ TABLE OF CONTENTS<br>
   - [7.3 Contacts](#73-contacts)
   - [7.4 Open Camera](#74-open-camera)
   - [7.5 Simple Task Cloudless](#75-simple-task-cloudless)
-- [8. Factory reset](#7-factory-reset)  
+- [8. Factory reset](#8-factory-reset)
+- [9. Fairphone Open Source](#9-fairphone-open-source)
 ***
 # 1. Disclaimer
 Installing Lineage on your smartphone might lead to a data loss or hardware damage. The author is not responsible for this, when you try it then it is your own risk.
@@ -109,7 +110,7 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
 ### 2.7.3 Termux
 [Termux](https://f-droid.org/en/packages/com.termux/) is a Linux Terminal emulator with command shell under [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
 ***
-# 3. Unknown Sources
+# 3. Settings Unknown Sources
 Make sure that the option `Settings -> Security -> Unknown Sources` is switched off. Only switch it on temporarily during the time you need it, e.g. for installing f-droid.
 ***
 # 4. Android Debug Bridge (adb)
@@ -206,3 +207,5 @@ With the `Storage & USB tool` in `Settings` copy
 # 8. Factory reset
 See the Fairphone support page:<br>
 [How to return to Factory settings on my Fairphone 2](https://support.fairphone.com/hc/en-us/articles/115001610926-How-to-return-to-Factory-settings-on-my-Fairphone-2)
+# 9. Fairphone Open Source
+The company maintains its own [Fairphone Open Source](https://code.fairphone.com/projects/fp-osos/user/fairphone-open-source-os-installation-instructions.html) operating system.
