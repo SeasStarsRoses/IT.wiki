@@ -3,7 +3,7 @@
 <!-- See Table of Contents generator at http://tableofcontents.herokuapp.com/ -->
 - [1. Initiaton](#1-initiation)
   - [1.1 Disclaimer](#11-disclaimer)
-   - [1.2 Technical Specification](#12-technical-specification)
+  - [1.2 Technical Specification](#12-technical-specification)
     - [1.2.1 Wiki](#121-wiki)
     - [1.2.2 Support](#122-support)
     - [1.2.3 Tutorial](#123-tutorial)
@@ -60,9 +60,7 @@
     - [4.7.1 QR Scanner+](#471-qr-scanner)
     - [4.7.2 Simple Draw](#472-simple-draw)
     - [4.7.3 Termux](#473-termux)
-- [5. Google App Store](#5-google-app-store)
-  - [5.1 Racoon](#51-racoon)
-  - [5.2 Liapp](#52-liapp)
+- [5. Google App Store Racoon](#5-google-app-store-racoon)
 - [6. Backup](#6-backup)
   - [6.1 Prepare](#61-prepare)
   - [6.2 Compress](#62-copy)
@@ -105,6 +103,7 @@ On you Linux Laptop run the following commands.<br>
 * [ADB Sideload](https://twrp.me/faq/ADBSideload.html "Date: 30.04.2018")
   * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
   * Laptop: `sudo adb sideload <filename>`
+* Restart in recovery mode: `sudo adb reboot recovery`
 ***
 # 3. Lineage
 <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/LineageOS_Logo.svg" height="200" width="200"></a><br>
@@ -305,39 +304,8 @@ The [QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeS
 ### 4.7.3 Termux
 * [Termux](https://f-droid.org/en/packages/com.termux/) is a Linux Terminal emulator with command shell under [GNU General Public License (GPL) version 3](https://www.gnu.org/licenses/license-list.html#GNUGPLv3).
 * Choose the `su` command. When the super user prompt `#` is shown instead of `$`, then your smartphone is rooted.
-# 5.2 Google App Store
-## 5.1 Racoon
+# 5.2 Google App Store Racoon
 [Racoon](https://raccoon.onyxbits.de/releases) is the APK Downloader.
-## 5.2 Liapp
-* Liapp is a great Diabetes Health software that reads the FreeStyle Libre sensor.
-* The developer is the engineer [Marcel Klug](http://www.marcelklug.de/).
-* There are two major advantages in using Liapp:
-  * Liapp calculates the [current](http://www.marcelklug.de/2016/02/21/liapp-source-code/) Value.
-  * Information Security: Your data are on your smartphone and not in the cloud.
-* Choose the `su` command. When the prompt is `#` instead `$`, then your smartphone is rooted. [Liapp](https://play.google.com/store/apps/details?id=de.cm.liapp) is from the Google App Store. You can use the Software Racoon to download the App to your PC and then transfer it to your computer using the Adroid Device Bridge (ADB).
-* License
-  * Liapp is released under [Apache License Version 2.0](https://github.com/CMKlug/Liapp/blob/master/LICENSE).
-  * According to the [Readme](https://github.com/CMKlug/Liapp/blob/master/README.md):<br>
-    `This are not the entire code! The function to calculate the "current" Value and the interpretation of the Tag-data are missing because you have to know what you're doing and think about it by yourself if you want to use this code for your own project.`    
-* According to Liapp on Google App store reviews: [Works perfectly on my Nexus 6P](https://play.google.com/store/apps/details?id=de.cm.liapp&showAllReviews=true).
-* The [Liapp code](https://github.com/CMKlug/Liapp) is on GitHub.
-* Configuration
-  * Google Nexus P6
-    * `Settings`
-      * Set `Apps & notifications` :arrow_right: `Liapp` :arrow_right: `Permission` :arrow_right: `storage`.
-      * `Security & Privacy` :arrow_right: `Privacy Guard`
-        * Switch off the option `Enabled by default` to make sure that the  from Lineage does not block the Liapp app.
-        * Make sure that in the line with the `Liapp` app the `Privacy Guard` Icon is switched off, which means grey.
-      * Enable Near Field Communication (NFC) in `Connected devices` :arrow_right: `NFC`.
-    * When you are using a Firewall, make sure that it does not block Liapp or NFC.
-  * Liapp `Settings`
-    * Switch off the `Fast Scan` option.
-    * Enable `Debugmode`.
-* Run the app:
-    * Go to `Scan` screen and touch `Scan a sensor`.
-    * Hold back of smartphone to the sensor until you hear a vibration or sound.
-    * Wait until you hear vibration or sound again.
-* Thank you Marcel Klug for this awesome software!
 # 6. Backup
 ## 6.1 Prepare
 For example copy everything to the folder `System/Internal/Backup`.

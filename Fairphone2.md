@@ -41,6 +41,7 @@ TABLE OF CONTENTS<br>
   - [6.1 Download](#61-download)
   - [6.2 Install](#62-install)
   - [6.3 Update](#63-update)
+  - [6.4 Upgrade](#64-upgrade)
 - [7. Backup](#7-backup)
   - [7.1 Calendar](#71-calendar)
   - [7.2 Camera](#72-camera)
@@ -133,13 +134,14 @@ On you Linux Laptop run the following commands.<br>
 * Remount for write rights: `sudo adb remount`
 * Restart in recovery mode: `sudo adb reboot recovery`
 * [ADB Sideload](https://twrp.me/faq/ADBSideload.html "Date: 30.04.2018")
-  * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
+  * Smartphone: Reboot in recovery mode. Activate sideload in TWRP
   * Laptop: `sudo adb sideload <filename>`
 ***
 # 5. TeamWin Recovery Project (TWRP)
 ## 5.1 Download
 Download for Fairphone 2:
 * [Image](https://twrp.me/Devices/Fairphone/)
+  Verify checksum: `md5sum twrp-3.2.2-0-FP2.img`
 * [App](https://twrp.me/fairphone/fairphone2.html)
 
 ## 5.2 Wipe
@@ -191,6 +193,8 @@ When there is a new update available, download and install it:
 * Verify checksum: `sha256sum lineage-14.1-yyyymmdd-nightly-FP2-signed.zip`
 * Root the device again.
 * Troubleshoting: When the Fairphone can not download the newest Lineage file, then switch the Firewall off.
+## 6.4 Upgrade
+The Upgrade to LineageOS 15.1 (Android 8.1) is discussed on the [Fairphone support pages](https://forum.fairphone.com/t/fairphone-2-lineageos-15-1-android-8-1-installation-error/43187)
 ***
 # 7. Backup
 An easy way is to backup data to the SD-Card.
