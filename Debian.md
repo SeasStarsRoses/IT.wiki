@@ -7,10 +7,11 @@
     - [1.1.2 XSane Image Scanner](#112-xsane-image-scanner)
     - [1.1.3 Sane Command Line](#113-sane-command-line)
   - [1.2 File concatenation and conversion](#12-file-concatenation-and-conversion)
-    - [1.2.1 PDF](#121-pdf)
-    - [1.2.2 PNG](#122-png)
-    - [1.2.3 PNG to PDF](#123-png-to-pdf)
-    - [1.2.4 TXT](#124-txt)
+    - [1.2.1 PDF Toolkit](#121-pdf-toolkit)
+    - [1.2.2 PDFSAM](#122-pdfsam)
+    - [1.2.3 PNG](#123-png)
+    - [1.2.4 PNG to PDF](#124-png-to-pdf)
+    - [1.2.5 TXT](#125-txt)
   - [1.3 OCR](#13-ocr)
     - [1.3.1 Tesseract.ocr](#131-tesseract-ocr)   
     - [1.3.2 Lios](#132-lios)
@@ -20,14 +21,18 @@
   - [2.1 Developer Mode](#21-developer-mode)
   - [2.2 Run](#22-run)
 ***
+
 # 1. Scanning
+
 ## 1.1 Scanner
+
 ## 1.1.1 Simple Scan
 With `Simple Scan` you can scan several pages, crop them and save them as PDF. The tool is good for quick scans. Documents can be saved as `PDF`, `JPF` and `PNG`.
+
 ## 1.1.2 XSane Image Scanner
 The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https://www.scantips.com/basics04.html) with `300 DPI` and `Line Art`. You can use it for texts with the following options:
 * Main screen
-  * `Number of pages to scan`. Choose: 
+  * `Number of pages to scan`. Choose:
     * 1 for manual
     * n for Automatic Document Feeder (ADF)
   * `Selects the scan source, such as document feeder`: Choose `Auto` or `ADF`.
@@ -41,6 +46,7 @@ The XSane Image Scanner recommends to scan texts in their [Scanning Tips](https:
   * Use the buttons to turn the image.
   * Save it as PDF using `File` :arrow_right: `Save image`.
   * Close `Viewer` to scan the next page.
+
 ### 1.1.3 Sane Command Line
 With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Scanner-HOWTO/testing.html) commands:
 * Scan a page from manual tray in `tiff` format to the file `output.tiff`:
@@ -48,29 +54,46 @@ With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Sca
   * Possible formats are e.g. `png` or `tiff`
   * Paper size A4 is 210 by 297 millimetres according to [Wikipedia](https://en.wikipedia.org/wiki/Paper_size#German_extensions "Wikipedia: Paper size, Date: 28.04.2018").
 * Available options: `man scanimage`
+
 ## 1.2 File concatenation and conversion
-### 1.2.1 PDF
+
+### 1.2.1 PDF Toolkit
 * The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
 * [Features](https://linuxaria.com/recensioni/work-with-pdf-on-linux-with-pdftk): The PDF Toolkit is an open source cross-platform tool for manipulating PDF documents. pdftk is capable of splitting, merging, encrypting, decrypting, uncompressing, recompressing, and repairing PDFs.
 * Installation: `sudo apt-get install pdftk`
 * [Concatenate two files](https://stackoverflow.com/questions/2507766/merge-convert-multiple-pdf-files-into-one-pdf): `pdftk file1.pdf file2.pdf cat output all.pdf`
 * `Syntax`: http://web.mit.edu/outland/arch/sun4x_58/build/pdftk-1.12/pdftk.1.html
-### 1.2.2 PNG
-Concatenate two files `input1.png` and `input2.png` to a file `output.png`:<br>
+
+### 1.2.2 PDFSAM
+* PDFSAM is an Open Source tool. It can split and merge PDF files. It can create a content of table from the file names.
+* Installation
+  * PDFSAM is included in the debian repositories, but in an old version.
+  * Instruction for the newer version
+    * [Download](https://pdfsam.org/download-pdfsam-basic/)
+    * [Installation](https://www.linuxhelp.com/how-to-install-pdfsam-in-ubuntu)
+  * Launch from command line with the command `pdfsam`
+
+### 1.2.3 PNG
+* Concatenate two files `input1.png` and `input2.png` to a file `output.png`:<br>
 `convert input1.png input1.png -append output.png`
-### 1.2.3 PNG to PDF
+* Turn and Crop an image with the `Shotwell viewer`.
+
+### 1.2.4 PNG to PDF
 [Linuxquestions.org](https://www.linuxquestions.org/questions/linux-newbie-8/command-line-to-convert-png-to-pdf-4175519718/) describes how to convert one or more `png` files to `pdf`:<br>
 `convert input1.png input2.png output.pdf`<br>
 The software `GIMP` (GNU Image Manipulation Program) can crop a `png` file and export the result as `pdf` by using the menu `File` :arrow_right: `Export As`.
-### 1.2.4 TXT
+
+### 1.2.5 TXT
 Concatenate the files `input1.txt` and `input2.txt` to the file `output.txt`:<br>
 >cat input1.txt input2.txt > output.txt
 ***
+
 # 1.3 OCR
-| <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>         | 
+| <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>         |
 | ------------- |
-| Copyright: [https://commons.wikimedia.org/wiki/File:TesseractLogo.png](https://commons.wikimedia.org/wiki/File:TesseractLogo.png)     | 
+| Copyright: [https://commons.wikimedia.org/wiki/File:TesseractLogo.png](https://commons.wikimedia.org/wiki/File:TesseractLogo.png)     |
 ***
+
 ## 1.3.1 Tesseract-ocr
 [Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).<br>
 The [Command-Line usage](https://github.com/tesseract-ocr/tesseract/wiki/Command-Line-Usage) is described in GitHub. <br>
@@ -80,33 +103,39 @@ Language support:
 * English : `tesseract input.png output -l eng`  
 * German: `tesseract input.png output -l deu`
 * [How to run tesseract with multiple languages one time](https://stackoverflow.com/questions/24379781/tesseract-how-to-run-tesseract-with-multiple-languages-one-time#27602888)
+
 ## 1.3.2 Lios
 * [Lios](https://sourceforge.net/projects/lios/) is a free and open source software for converting print into text using a scanner or camera. It can also produce text from other sources. Such as images, Pdf, or screenshot. Lios is released under GPL3 licence.<br>
 * The official Debian packages include `Lios`. You do not need to install it via shell, there is a graphical way via `Software`.
 * Lios cannot read German Umlaute, so the German language has to be installed first to get better results.
 * Rectangles can be defined where the software is searching for text.
 * `LIOS` is using `Tesseract-ocr` as OCR engine.
+
 ## 1.3.3 gImageReader
 * [gImageReader](https://github.com/manisandro/gImageReader) is a simple frontent for `tesseract-ocr`.
 * It is a free software under the [GNU General Public License v3.0](https://github.com/manisandro/gImageReader/blob/master/COPYING).
 * It is available in the officially [Debian repositories](https://packages.debian.org/unstable/main/gimagereader).
+
 # 1.4 Compression
 [Zip](https://unix.stackexchange.com/questions/57013/zip-all-files-in-directory#57014) a directory `mydir` into a file `myfile.zip`:<br>
 `zip -r myfiles.zip mydir`
+
 # 2. Android Debug Bridge (adb)
+
 ## 2.1 Developer Mode
 Enable Developer Mode on Smartphone:<br>
 * Click seven times at `Settings -> About phone -> Build number`
 * A message shows up like: `You are now a developer` or `Developer mode has been enabled`
 * Enable USB Debugging on Smartphone: Choose `Settings ->  Developer Options -> USB debugging -> on`
 * To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
+
 ## 2.2 Run
 On you Linux Laptop run the following commands.<br>
 * Launch adb server: `sudo adb start-server`.
 * List your smartphone: `sudo adb devices`.
-* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again. 
+* Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again.
 * Get a shell: `sudo adb shell`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`.
-* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download` 
+* Copy all files in `Download directory` from Smartphone to Laptop: `sudo adb pull /storage/self/primary/Download`
 * Copy a file from Laptop to Smartphone `Download directory`: `sudo adb push <filename> /storage/self/primary/Download`
 * Remount for write rights: `sudo adb remount`.
 * Restart in recovery mode: `sudo adb reboot recovery`
