@@ -15,11 +15,14 @@
     - [1.3.3 gImageReader](#133-gimagereader)
   - [1.4 Compression](#14-compression)
 - [2. PDF](#2-pdf)
-  - [2.2.1 PDF Toolkit](#221-pdf-toolkit)
-  - [2.2.2 PDFSAM](#222-pdfsam)
-  - [2.2.3 PNG to PDF](#223-png-to-pdf)
-  - [2.2.4 Rotate](#224-rotate)
-  - [2.2.5 Archive](#225-archive)
+  - [2.1 PDF Toolkit](#21-pdf-toolkit)
+  - [2.2 PDFSAM](#22-pdfsam)
+  - [2.3 PNG to PDF](#23-png-to-pdf)
+  - [2.4 Rotate](#24-rotate)
+  - [2.5 PDF Archive PDF/A](#25-pdf-archive-pdfa)
+    - [2.5.1 LibreOffice](#251-libreoffice)
+    - [2.5.2 Ghostscript](#252-ghostscript)
+    - [2.5.3 How to verify if a PDF document is in the PDF/A format](#253-how-to-verify-if-a-pdf-document-is-in-the-pdfa-format)
 - [3. Android Debug Bridge (adb)](#3-android-debug-bridge-adb)
   - [3.1 Developer Mode](#31-developer-mode)
   - [3.2 Run](#22-run)
@@ -106,14 +109,14 @@ Language support:
 ***
 # 2. PDF
 
-### 2.2.1 PDF Toolkit
+### 2.1 PDF Toolkit
 * The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
 * [Features](https://linuxaria.com/recensioni/work-with-pdf-on-linux-with-pdftk): The PDF Toolkit is an open source cross-platform tool for manipulating PDF documents. pdftk is capable of splitting, merging, encrypting, decrypting, uncompressing, recompressing, and repairing PDFs.
 * Installation: `sudo apt-get install pdftk`
 * [Concatenate two files](https://stackoverflow.com/questions/2507766/merge-convert-multiple-pdf-files-into-one-pdf): `pdftk file1.pdf file2.pdf cat output all.pdf`
 * `Syntax`: http://web.mit.edu/outland/arch/sun4x_58/build/pdftk-1.12/pdftk.1.html
 
-### 2.2.2 PDFSAM
+### 2.2 PDFSAM
 * PDFSAM is an Open Source tool. It can split, merge, and rotate PDF files. It can create a content of table from the file names.
 * Installation
   * PDFSAM is included in the debian repositories, but in an old version.
@@ -122,55 +125,68 @@ Language support:
     * [Installation](https://www.linuxhelp.com/how-to-install-pdfsam-in-ubuntu)
   * Launch from command line with the command `sudo pdfsam`
 
-### 2.2.3 PNG to PDF
+### 2.3 PNG to PDF
   [Linuxquestions.org](https://www.linuxquestions.org/questions/linux-newbie-8/command-line-to-convert-png-to-pdf-4175519718/) describes how to convert one or more `png` files to `pdf`:<br>
   `convert input1.png input2.png output.pdf`<br>
   The software `GIMP` (GNU Image Manipulation Program) can crop a `png` file and export the result as `pdf` by using the menu `File` :arrow_right: `Export As`.
 
-### 2.2.4 Rotate
+### 2.4 Rotate
 Document Viewer ist the Debian standard tool for viewing PDF files. It is possibe to turn PDF files horizontally and vertically with the menu option `View Options` and then `Rotate Left` and `Rotate Right`.
 
-### 2.2.5 Archive
+### 2.5 PDF Archive PDF/A
 [PDF/A](https://en.wikipedia.org/wiki/PDF/A) is an ISO-standardized version of the Portable Document Format (PDF) specialized for use in the archiving and long-term preservation of electronic documents.
 
-StackExchange discusses option of [Converting PDF to PDF/A](https://unix.stackexchange.com/questions/79516/converting-pdf-to-pdf-a).
+StackExchange discusses tools options of [Converting PDF to PDF/A](https://unix.stackexchange.com/questions/79516/converting-pdf-to-pdf-a).
 
 The PDF Asscociation runs a [competence center](https://www.pdfa.org/working-group/pdfa-competence-center/) about long-term archiving.
 
+### 2.5.1 LibreOffice
 LibreOffice can export files to PDF-A, for example in LibreOffice Writer choose the menu `File` :arrow_right: `Export as PDF...`. In the `PDF Options` Dialog choose the option `Archive PDF/A-1a(ISO 19005-1)`.
 
-[Apache PDFBox](https://pdfbox.apache.org/) can displays if files are in the PDF Archive format.
+### 2.5.2 Ghostscript
 
-[Droid](http://digital-preservation.github.io/droid/) (Digital Record and Object Identification) is a software developed by The National Archives to perform automated batch identification of file formats. Download and Install (not yet working):
+[Ghostscript](https://www.ghostscript.com/) is an interpreter for the PostScript language and for PDF. Ghostscript is supplied as part of every major Linux distribution, e.g. Debian.
 
-* [Download](http://digital-preservation.github.io/droid/) the `tar.gz` file.
-* Extract the file
-* Read the `README.md`
-* Read the `Running DROID.txt` in the `droid-binary/bin` directory.
-* In the Terminal
-  * Set the `JAVA_HOME` environment variable, to the JDK path, e.g.<br>
-`export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-amd64"`  
-  * Navigate to the `droid-binary/bin` directory.
-  * Change the permissions:
-    * chmod +x droid.sh
-  * Run maven: `/home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn clean install`
-* Not yet working because of missing library
-  * See the code on [GitHub](https://github.com/digital-preservation/droid)
-  * Clone with `git clone https://github.com/digital-preservation/droid.git`
-  * /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn install:install-file -Dfile=beansbinding-1.2.1.jar -DgroupId=beansbinding -DartifactId=beansbinding -Dversion=1.2.1 -Dpackaging=jar
-  * /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn install:install-file -Dfile=org-openide-util-1.jar -DgroupId=org.openide -DartifactId=org-openide-util -Dversion=1 -Dpackaging=jar
-  * /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn install:install-file -Dfile=swing-outline-1.4.1.jar -DgroupId=org.openide -DartifactId=swing-outline -Dversion=1.4.1 -Dpackaging=jar
+It might be necessary to install it, see the [FAQs](https://www.ghostscript.com/faq.html): `apt-get install ghostscript`
 
-[VeraPDF](http://verapdf.org/software/) is an Validator for PDF Archive files. The software uses a GNU General Public License v3. Download and Installation:
+The command `gs` is outlined in the [documentation](https://www.ghostscript.com/doc/current/Use.htm).
 
-* Check security: `sha512sum apache-maven-3.6.0-bin.tar.gz`
-* Git:
-  * `git clone https://github.com/veraPDF/veraPDF-library`
-  * `cd veraPDF-library/`
-  * `git checkout master`
-* Maven:
-  * Download Apache Maven Binary tar.gz archive: `apache-maven-3.6.0-bin.tar.gz`
-  * Not yet working: `sudo /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn clean install`
+The following code example converts a file from the format PDF to PDF/A. For example `pdf2pdfa myfile.pdf` converts a given file `myfile.pdf` into `myfile_a.pdf`:
+```bash
+#!/bin/bash
+
+echo Welcome to the converter PDF to PDF Archive
+echo Usage with e.g. input.pdf: pdf2pdfa input.pdf
+echo more info at https://unix.stackexchange.com/questions/79516/converting-pdf-to-pdf-a
+pdf_input=$1
+echo pdf_input=${pdf_input}
+ps_output=${pdf_input%.*}.ps
+echo ps_output=${ps_output}
+pdfa_output=${pdf_input%.*}_a.pdf
+echo pdfa_output=${pdfa_output}
+echo command=pdftops $pdf_input $ps_output
+pdftops $pdf_input $ps_output
+
+gs -dPDFA -dBATCH -dNOPAUSE -dNOOUTERSAVE -sProcessColorModel=DeviceCMYK -sDEVICE=pdfwrite -sPDFACompatibilityPolicy=1 -sOutputFile=$pdfa_output $ps_output
+```
+A a short help can be displayed with `gs -h`
+
+Some flages of the `gs` command are:
+* `-dBATCH`: Causes Ghostscript to exit after processing all files named on the command line, rather than going into an interactive loop reading PostScript commands. Equivalent to putting `-c quit` at the end of the command line.
+* `-dNOOUTERSAVE`: Suppresses the initial save that is used for compatibility with Adobe PS Interpreters that ordinarily run under a job server. If a job server is going to be used to set up the outermost save level, then `-dNOOUTERSAVE` should be used so that the restore between jobs will restore global VM as expected.
+* `-dNOPAUSE`: no pause after page
+* `-dDEVICE=<devname>`: select device
+* `-sOutputFile=<file>`: select output file
+
+pdftops is a Portable Document Format (PDF) to PostScript converter, according to the [https://linux.die.net/man/1/pdftops](https://linux.die.net/man/1/pdftops). The following command converts the PDF document `input.pdf` to the PostScript Document `output.ps`:
+
+ `pdftops input.pdf output.ps`
+
+### 2.5.3 How to verify if a PDF document is in the PDF/A format
+In Debian Linux right click on a PDF file and select `properties`. In the `Document` tab you can see the Format, e.g.:
+* `PDF-1.3` for a normal PDF document
+* `PDF/A -1b` for an Archive PDF document
+
 
 ***
 # 3. Android Debug Bridge (adb)
