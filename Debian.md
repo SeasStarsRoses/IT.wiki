@@ -7,21 +7,26 @@
     - [1.1.2 XSane Image Scanner](#112-xsane-image-scanner)
     - [1.1.3 Sane Command Line](#113-sane-command-line)
   - [1.2 File concatenation and conversion](#12-file-concatenation-and-conversion)
-    - [1.2.1 PDF Toolkit](#121-pdf-toolkit)
-    - [1.2.2 PDFSAM](#122-pdfsam)
-    - [1.2.3 PNG](#123-png)
-    - [1.2.4 PNG to PDF](#124-png-to-pdf)
-    - [1.2.5 TXT](#125-txt)
+    - [1.2.1 PNG](#121-png)
+    - [1.2.2 TXT](#122-txt)
   - [1.3 OCR](#13-ocr)
     - [1.3.1 Tesseract.ocr](#131-tesseract-ocr)   
     - [1.3.2 Lios](#132-lios)
     - [1.3.3 gImageReader](#133-gimagereader)
   - [1.4 Compression](#14-compression)
-- [2. Android Debug Bridge (adb)](#2-android-debug-bridge-adb)
-  - [2.1 Developer Mode](#21-developer-mode)
-  - [2.2 Run](#22-run)
+- [2. PDF](#2-pdf)
+  - [2.2.1 PDF Toolkit](#221-pdf-toolkit)
+  - [2.2.2 PDFSAM](#222-pdfsam)
+  - [2.2.3 PNG to PDF](#223-png-to-pdf)
+  - [2.2.4 Rotate](#224-rotate)
+  - [2.2.5 Archive](#225-archive)
+- [3. Android Debug Bridge (adb)](#3-android-debug-bridge-adb)
+  - [3.1 Developer Mode](#31-developer-mode)
+  - [3.2 Run](#22-run)
+- [4. Apache Maven](#4-apache-maven)
+  - [4.1 Info](#41-info)
+  - [4.2 Download and Installation](#41-download-and-installation)
 ***
-
 # 1. Scanning
 
 ## 1.1 Scanner
@@ -57,42 +62,20 @@ With Sane it is possible to scan using [scanimage](http://www.tldp.org/HOWTO/Sca
 
 ## 1.2 File concatenation and conversion
 
-### 1.2.1 PDF Toolkit
-* The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
-* [Features](https://linuxaria.com/recensioni/work-with-pdf-on-linux-with-pdftk): The PDF Toolkit is an open source cross-platform tool for manipulating PDF documents. pdftk is capable of splitting, merging, encrypting, decrypting, uncompressing, recompressing, and repairing PDFs.
-* Installation: `sudo apt-get install pdftk`
-* [Concatenate two files](https://stackoverflow.com/questions/2507766/merge-convert-multiple-pdf-files-into-one-pdf): `pdftk file1.pdf file2.pdf cat output all.pdf`
-* `Syntax`: http://web.mit.edu/outland/arch/sun4x_58/build/pdftk-1.12/pdftk.1.html
-
-### 1.2.2 PDFSAM
-* PDFSAM is an Open Source tool. It can split and merge PDF files. It can create a content of table from the file names.
-* Installation
-  * PDFSAM is included in the debian repositories, but in an old version.
-  * Instruction for the newer version
-    * [Download](https://pdfsam.org/download-pdfsam-basic/)
-    * [Installation](https://www.linuxhelp.com/how-to-install-pdfsam-in-ubuntu)
-  * Launch from command line with the command `pdfsam`
-
-### 1.2.3 PNG
+### 1.2.1 PNG
 * Concatenate two files `input1.png` and `input2.png` to a file `output.png`:<br>
 `convert input1.png input1.png -append output.png`
 * Turn and Crop an image with the `Shotwell viewer`.
 
-### 1.2.4 PNG to PDF
-[Linuxquestions.org](https://www.linuxquestions.org/questions/linux-newbie-8/command-line-to-convert-png-to-pdf-4175519718/) describes how to convert one or more `png` files to `pdf`:<br>
-`convert input1.png input2.png output.pdf`<br>
-The software `GIMP` (GNU Image Manipulation Program) can crop a `png` file and export the result as `pdf` by using the menu `File` :arrow_right: `Export As`.
-
-### 1.2.5 TXT
+### 1.2.3 TXT
 Concatenate the files `input1.txt` and `input2.txt` to the file `output.txt`:<br>
 >cat input1.txt input2.txt > output.txt
-***
 
+***
 # 1.3 OCR
 | <a href="url"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/TesseractLogo.png" height="64" width="624"></a><br>         |
 | ------------- |
 | Copyright: [https://commons.wikimedia.org/wiki/File:TesseractLogo.png](https://commons.wikimedia.org/wiki/File:TesseractLogo.png)     |
-***
 
 ## 1.3.1 Tesseract-ocr
 [Tesseract-ocr](https://github.com/tesseract-ocr) is an optical character recognition engine. It is free software, released under the [Apache License](https://en.wikipedia.org/wiki/Apache_License), Version 2.0. For more informations see [Wikipedia](https://en.wikipedia.org/wiki/Tesseract_(software)).<br>
@@ -120,16 +103,86 @@ Language support:
 [Zip](https://unix.stackexchange.com/questions/57013/zip-all-files-in-directory#57014) a directory `mydir` into a file `myfile.zip`:<br>
 `zip -r myfiles.zip mydir`
 
-# 2. Android Debug Bridge (adb)
+***
+# 2. PDF
 
-## 2.1 Developer Mode
+### 2.2.1 PDF Toolkit
+* The PDF Toolkit [pdftk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/) is able to concatenate several PDF files to one.
+* [Features](https://linuxaria.com/recensioni/work-with-pdf-on-linux-with-pdftk): The PDF Toolkit is an open source cross-platform tool for manipulating PDF documents. pdftk is capable of splitting, merging, encrypting, decrypting, uncompressing, recompressing, and repairing PDFs.
+* Installation: `sudo apt-get install pdftk`
+* [Concatenate two files](https://stackoverflow.com/questions/2507766/merge-convert-multiple-pdf-files-into-one-pdf): `pdftk file1.pdf file2.pdf cat output all.pdf`
+* `Syntax`: http://web.mit.edu/outland/arch/sun4x_58/build/pdftk-1.12/pdftk.1.html
+
+### 2.2.2 PDFSAM
+* PDFSAM is an Open Source tool. It can split, merge, and rotate PDF files. It can create a content of table from the file names.
+* Installation
+  * PDFSAM is included in the debian repositories, but in an old version.
+  * Instruction for the newer version
+    * [Download](https://pdfsam.org/download-pdfsam-basic/)
+    * [Installation](https://www.linuxhelp.com/how-to-install-pdfsam-in-ubuntu)
+  * Launch from command line with the command `sudo pdfsam`
+
+### 2.2.3 PNG to PDF
+  [Linuxquestions.org](https://www.linuxquestions.org/questions/linux-newbie-8/command-line-to-convert-png-to-pdf-4175519718/) describes how to convert one or more `png` files to `pdf`:<br>
+  `convert input1.png input2.png output.pdf`<br>
+  The software `GIMP` (GNU Image Manipulation Program) can crop a `png` file and export the result as `pdf` by using the menu `File` :arrow_right: `Export As`.
+
+### 2.2.4 Rotate
+Document Viewer ist the Debian standard tool for viewing PDF files. It is possibe to turn PDF files horizontally and vertically with the menu option `View Options` and then `Rotate Left` and `Rotate Right`.
+
+### 2.2.5 Archive
+[PDF/A](https://en.wikipedia.org/wiki/PDF/A) is an ISO-standardized version of the Portable Document Format (PDF) specialized for use in the archiving and long-term preservation of electronic documents.
+
+StackExchange discusses option of [Converting PDF to PDF/A](https://unix.stackexchange.com/questions/79516/converting-pdf-to-pdf-a).
+
+The PDF Asscociation runs a [competence center](https://www.pdfa.org/working-group/pdfa-competence-center/) about long-term archiving.
+
+LibreOffice can export files to PDF-A, for example in LibreOffice Writer choose the menu `File` :arrow_right: `Export as PDF...`. In the `PDF Options` Dialog choose the option `Archive PDF/A-1a(ISO 19005-1)`.
+
+[Apache PDFBox](https://pdfbox.apache.org/) can displays if files are in the PDF Archive format.
+
+[Droid](http://digital-preservation.github.io/droid/) (Digital Record and Object Identification) is a software developed by The National Archives to perform automated batch identification of file formats. Download and Install (not yet working):
+
+* [Download](http://digital-preservation.github.io/droid/) the `tar.gz` file.
+* Extract the file
+* Read the `README.md`
+* Read the `Running DROID.txt` in the `droid-binary/bin` directory.
+* In the Terminal
+  * Set the `JAVA_HOME` environment variable, to the JDK path, e.g.<br>
+`export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-amd64"`  
+  * Navigate to the `droid-binary/bin` directory.
+  * Change the permissions:
+    * chmod +x droid.sh
+  * Run maven: `/home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn clean install`
+* Not yet working because of missing library
+  * See the code on [GitHub](https://github.com/digital-preservation/droid)
+  * Clone with `git clone https://github.com/digital-preservation/droid.git`
+  * /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn install:install-file -Dfile=beansbinding-1.2.1.jar -DgroupId=beansbinding -DartifactId=beansbinding -Dversion=1.2.1 -Dpackaging=jar
+  * /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn install:install-file -Dfile=org-openide-util-1.jar -DgroupId=org.openide -DartifactId=org-openide-util -Dversion=1 -Dpackaging=jar
+  * /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn install:install-file -Dfile=swing-outline-1.4.1.jar -DgroupId=org.openide -DartifactId=swing-outline -Dversion=1.4.1 -Dpackaging=jar
+
+[VeraPDF](http://verapdf.org/software/) is an Validator for PDF Archive files. The software uses a GNU General Public License v3. Download and Installation:
+
+* Check security: `sha512sum apache-maven-3.6.0-bin.tar.gz`
+* Git:
+  * `git clone https://github.com/veraPDF/veraPDF-library`
+  * `cd veraPDF-library/`
+  * `git checkout master`
+* Maven:
+  * Download Apache Maven Binary tar.gz archive: `apache-maven-3.6.0-bin.tar.gz`
+  * Not yet working: `sudo /home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn clean install`
+
+***
+# 3. Android Debug Bridge (adb)
+
+## 3.1 Developer Mode
 Enable Developer Mode on Smartphone:<br>
 * Click seven times at `Settings -> About phone -> Build number`
 * A message shows up like: `You are now a developer` or `Developer mode has been enabled`
 * Enable USB Debugging on Smartphone: Choose `Settings ->  Developer Options -> USB debugging -> on`
 * To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
 
-## 2.2 Run
+## 3.2 Run
 On you Linux Laptop run the following commands.<br>
 * Launch adb server: `sudo adb start-server`.
 * List your smartphone: `sudo adb devices`.
@@ -142,4 +195,24 @@ On you Linux Laptop run the following commands.<br>
 * ADB Sideload
   * Smartphone: Reboot in revovery mode. Activate sideload in TWRP
   * Laptop: `sudo adb sideload <filename>`
+
 ***
+# 4. Apache Maven
+## 4.1 Info
+<a href="url"><img src="http://maven.apache.org/images/maventxt_logo_200.gif" alt="See https://en.wikipedia.org/wiki/Apache_Maven#/media/File:Maven_logo.svg"  style="width:462px;height:106px;margin-right:15px;margin-bottom:15px;float:left"></a>
+[Apache Maven](https://maven.apache.org/) can manage a project's build, reporting and documentation from a central piece of information.
+<br><br>
+***
+
+## 4.2 Download and Installation
+* Install Java JDK
+* [Download the Binary tar.gz archive](https://maven.apache.org/download.cgi) `apache-maven-3.6.0-bin.tar.gz`
+* Verify the checksum with `sha512sum apache-maven-3.6.0-bin.tar.gz`
+* Extract the file
+* Terminal
+  * Set the `JAVA_HOME` environment variable, to the JDK path, e.g.<br>
+    `export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-amd64"`
+  * Navigate to the `bin` directory
+  * Check the version number using `./mvn --version`
+  * Or use your installation path, e.g.
+   `/home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn --version`
