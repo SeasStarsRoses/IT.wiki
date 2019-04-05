@@ -29,6 +29,7 @@
 - [4. Apache Maven](#4-apache-maven)
   - [4.1 Info](#41-info)
   - [4.2 Download and Installation](#41-download-and-installation)
+- [5. Disk Space](#5-disk-space)
 ***
 # 1. Scanning
 
@@ -123,6 +124,8 @@ Language support:
   * Instruction for the newer version
     * [Download](https://pdfsam.org/download-pdfsam-basic/)
     * [Installation](https://www.linuxhelp.com/how-to-install-pdfsam-in-ubuntu)
+  * Set the `JAVA_HOME` environment variable, to the JDK path, e.g.<br>
+    `export JAVA_HOME="/usr/lib/jvm/java-1.8.0-openjdk-amd64"`
   * Launch from command line with the command `sudo pdfsam`
 
 ### 2.3 PNG to PDF
@@ -232,3 +235,6 @@ On you Linux Laptop run the following commands.<br>
   * Check the version number using `./mvn --version`
   * Or use your installation path, e.g.
    `/home/user/SW/apache-maven/apache-maven-3.6.0-bin/apache-maven-3.6.0/bin/mvn --version`
+***
+# 5. Disk Space
+See [Observe partition disk usage](https://wiki.debian.org/DiskFull "05.04.19")
