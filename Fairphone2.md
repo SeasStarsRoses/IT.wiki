@@ -159,7 +159,7 @@ Enable Developer Mode on Smartphone:<br>
 * To be able to flash the device: Choose `Settings ->  System -> Developer Options -> OEM Unlocking -> on`
 
 ## 4.2 Run
-On you Linux Laptop run the following commands.<br>
+On you Linux Laptop run the following commands.<br>push
 * Launch adb server: `sudo adb start-server`
 * List your smartphone: `sudo adb devices`
 * Get root: `sudo adb root`. You might need to confirm the question `Allow USB-Debugging` on your device with `Yes`. Then you might need to type `sudo adb root` again.
@@ -220,9 +220,10 @@ When there is a new update available, download and install it:
   * Switch it on again by holding the `Power` and `Volume Down` buttons at the same time.
   * Release the buttons as soon as you see the Fairphone logo.
   * In case this is not working use the following workound: Download and install from `Settings -> About Phone -> LineageOS updates`, this launches TWRP for you.
-* Reboot in other mode
+* Reboot to TWRP
   * Switch the Fairphone Off
   * Switch it on again by holding the `Power` and `Volume Up` buttons at the same time.
+  * Release the button when the following text is displayed: `FAIRPHONE, POWERED BY android`
 * Team Win Recovery Project (TWRP)
   * Wipe when necessary as described in FAQ: [What should I wipe in TWRP](https://twrp.me/faq/whattowipe.html)
   * Make sure the device is loaded 100% and plugged in to a power source.
