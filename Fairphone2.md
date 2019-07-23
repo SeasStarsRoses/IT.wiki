@@ -128,7 +128,7 @@ Blocks network traffic without root access.
   * Set `Turn Screen On` to a value like for example `30 seconds`, otherwise the screen will be always displayed and you might run out of power after a while.
 
 ### 2.6.2 QuickDic
-[QuickDic](https://f-droid.org/en/packages/de.reimardoeffinger.quickdic/) is an offline translation dictionary.
+[QuickDic](https://f-droid.org/en/packages/de.reimardoeffinger.quickdic/) is an offline translation dictionary
 
 ### 2.6.3 Weather
 [Weather](https://f-droid.org/en/packages/org.secuso.privacyfriendlyweather/) shows weather information and forecast provided by [Open Weather Map](http://openweathermap.org/).
@@ -267,6 +267,10 @@ With the `Storage & USB tool` in `Settings` copy
 # 8. Factory reset
 * [How to return to Factory settings on my Fairphone 2](https://support.fairphone.com/hc/en-us/articles/115001610926-How-to-return-to-Factory-settings-on-my-Fairphone-2)
 * [Manually install Fairphone OS](https://support.fairphone.com/hc/en-us/articles/207914363-Manually-install-Fairphone-OS-for-the-Fairphone-2)
+  * Download and extract `FP2 - Binary images of Fairphone OS 19.05.3 (~766MB)`
+  * Boot into TWPR
+  * Choose the menus to reboot in bootloader mode
+  * ./flash-for-unix.sh
 * Troubleshooting
   * Error Message
 ```
