@@ -1,3 +1,5 @@
+How to root a Fairphone 3
+
 Table of contents
 
 - [Update OS](#update-os)
@@ -12,7 +14,7 @@ Table of contents
 
 # Unlock the bootloader
 * [Manage the bootloader of your FP3/FP3+ ](https://support.fairphone.com/hc/en-us/articles/360048646311-Manage-the-bootloader-of-your-FP3-FP3-)
-* Result: 
+* Result:
   * Inner unknown failure
   * Processing
 
