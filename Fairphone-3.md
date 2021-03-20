@@ -1,0 +1,19 @@
+TABLE OF CONTENTS<br>
+{:toc max_level=3}
+
+# Update OS
+[Update OS](https://support.fairphone.com/hc/en-us/articles/360048639271-Update-FP3-FP3-to-the-latest-software)
+
+# Unlock the bootloader
+* [Manage the bootloader of your FP3/FP3+ ](https://support.fairphone.com/hc/en-us/articles/360048646311-Manage-the-bootloader-of-your-FP3-FP3-)
+* Result: 
+  * Inner unknown failure
+  * Processing
+
+# Root device
+ * [How to root the Fairphone 3?](https://forum.fairphone.com/t/how-to-root-the-fairphone-3/53480/1)
+ * [How to root a Fairphone 3](https://adminblog.foucry.net/posts/info/root-fp3/)
+
+# LineageOS
+ * [Info about FP3](https://wiki.lineageos.org/devices/FP3)
+ * [Install LineageOS on FP3](Install LineageOS on FP3)
