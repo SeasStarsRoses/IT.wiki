@@ -22,4 +22,4 @@ Table of contents
 
 # LineageOS
  * [Info about FP3](https://wiki.lineageos.org/devices/FP3)
- * [Install LineageOS on FP3](Install LineageOS on FP3)
+ * [Install LineageOS on FP3](https://wiki.lineageos.org/devices/FP3/install)
