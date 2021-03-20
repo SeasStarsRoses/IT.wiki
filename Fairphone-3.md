@@ -1,5 +1,11 @@
-TABLE OF CONTENTS<br>
-{:toc max_level=3}
+Table of contents
+
+- [Update OS](#update-os)
+- [Unlock the bootloader](#unlock-the-bootloader)
+- [Root device](#root-device)
+- [LineageOS](#lineageos)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Update OS
 [Update OS](https://support.fairphone.com/hc/en-us/articles/360048639271-Update-FP3-FP3-to-the-latest-software)
