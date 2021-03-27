@@ -68,7 +68,7 @@
 [Open Camera](https://f-droid.org/en/packages/net.sourceforge.opencamera/) is a feature rich camera application.
 
 ## QR Scanner (Privacy Friendly)
-[QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeScanner/) belongs to the group of Privacy Friendly Apps from the research group SECUSO (Security, Usability and Society) by the Technische Universität Darmstadt, Germany. 
+[QR Scanner](https://f-droid.org/en/packages/com.secuso.privacyFriendlyCodeScanner/) belongs to the group of Privacy Friendly Apps from the research group SECUSO (Security, Usability and Society) by the Technische Universität Darmstadt, Germany.
 
 ## QuickDic
 [QuickDic](https://f-droid.org/en/packages/de.reimardoeffinger.quickdic/) is an offline translation dictionary
@@ -82,4 +82,12 @@ The [Calendar](https://f-droid.org/en/packages/com.simplemobiletools.calendar/) 
 ## Simple Contacts
 [Contacts](https://f-droid.org/packages/com.simplemobiletools.contacts/ Date: 30.04.2018) app by Tibor Kaputa can show, edit, export and import contacts.
 
+## Weather Forecast
+[Weather Forecast ](https://f-droid.org/en/packages/uk.org.boddie.android.weatherforecast/): This application downloads and displays weather forecasts from the yr.no service. 
+
 ## Weather (Privacy Friendly)
+[Weather (Privacy Friendly)](https://f-droid.org/en/packages/org.secuso.privacyfriendlyweather/ Date: 27.03.2021)
+- The app belongs to the group of Privacy Friendly Apps developed at the
+SECUSO research group of Technische Universitaet
+Darmstadt. It does not require any permission and relinquishes advertisement and tracking mechanisms.
+- ''NonFreeNet:'' OpenWeatherMap service itself is not open source.
